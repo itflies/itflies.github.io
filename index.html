@@ -1,1356 +1,952 @@
-<!-- itFlies GmbH Website by @itflies.ch - https://itflies.ch
-Copyright 2025 itFlies GmbH -->
-<!DOCTYPE HTML>
-
-<html lang="de">
+<!-- itFlies GmbH Website - https://www.itflies.ch -->
+<!DOCTYPE html>
+<html lang="de-CH">
 <head>
-	<!-- Content Security Policy (CSP), X-XSS-Protection Header um Cross-Site Scripting (XSS) zu verhindern -->
 	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<!-- Google tag (gtag.js) Auskommentiert, falls wieder rein braucht es Cookie Policy! wir verzichten bewusst stand 20.04.2026-->
-	<!--
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-4HZ6KTHHXR"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<title>itFlies GmbH | Businessportale &amp; SAP Business One Lösungen (Schweiz)</title>
+	<meta name="description" content="Massgeschneiderte Businessportale für KMU – nahtlos integriert in SAP Business One. Prozesse digitalisieren, Medienbrüche vermeiden, ohne Benutzerlizenzen."/>
+	<link rel="canonical" href="https://www.itflies.ch/"/>
 
-            gtag('config', 'G-4HZ6KTHHXR');
-        </script>-->
-	<!-- <base href="https://www.itflies.ch/"> -->
-	<!-- <meta name="keywords"
-            content="itFlies GmbH, Cloud-Lösungen, Mobile Apps, Portallösungen, Partnerportal, Businessportal, Kundenportal, Zeiterfassungsportal, Individual-Software, Softwareentwicklung, IT-Beratung, Projektmanagement, Projektleitung, ERP, Hermes, SAP Business One, Schweiz, Digitalisierung, Dokumentation, AsciiDoc, Antora, Asciidoctor, CSS, HTML, JavaScript, TypeScript, C#, .NET, REST-API, Nachhaltigkeit, Datenschutz, Informationssicherheit, Gemini CLI, KI, KI-Beratung, Digitalisierungsstrategie, KI-Workshop, Anwendungsfallanalyse, PWA">
-         -->
+	<!-- Open Graph / Social Media -->
+	<meta property="og:type" content="website"/>
+	<meta property="og:locale" content="de_CH"/>
+	<meta property="og:site_name" content="itFlies GmbH"/>
+	<meta property="og:title" content="itFlies GmbH | Businessportale für SAP Business One"/>
+	<meta property="og:description" content="Wir entwickeln massgeschneiderte Businessportale für SAP Business One. Für Mitarbeitende, Kunden und Geschäftspartner – mobil nutzbar, offlinefähig und ohne Benutzerlizenzen."/>
+	<meta property="og:url" content="https://www.itflies.ch/"/>
+	<meta property="og:image" content="https://www.itflies.ch/assets/images/home.png"/>
+	<meta name="twitter:card" content="summary_large_image"/>
+	<meta name="twitter:title" content="itFlies GmbH | Businessportale für SAP Business One"/>
+	<meta name="twitter:description" content="Massgeschneiderte Webportale und Prozesslösungen für SAP Business One und KMU in der Schweiz."/>
+	<meta name="twitter:image" content="https://www.itflies.ch/assets/images/home.png"/>
 
-	<title>itFlies GmbH | Digitale Businessportale & Prozesslösungen</title>
+	<!-- CSS (lokal gehostet, datenschutzfreundlich) -->
+	<link rel="stylesheet" href="assets/css/opensans.css"/>
+	<link rel="stylesheet" href="assets/css/fontawesome.css"/>
+	<link rel="stylesheet" href="assets/css/main.css"/>
 
-	<meta name="description"
-		  content="Massgeschneiderte Businessportale, mit oder ohne Integration in SAP Business One. Geschäftsprozesse digitalisieren und Mitarbeitende, Kunden und Lieferanten effizient einbinden." />
+	<!-- Favicon & PWA Manifest -->
+	<link rel="icon" type="image/x-icon" href="favicon.ico"/>
+	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"/>
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png"/>
+	<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+	<link rel="manifest" href="manifest.json"/>
+	<meta name="msapplication-TileColor" content="#ffffff"/>
+	<meta name="msapplication-TileImage" content="assets/images/logo/logo-itf-144x144.png"/>
+	<meta name="theme-color" content="#b4201f"/>
 
-	<!-- START Open Graph-Tags für Social Media Integration -->
-	<meta property="og:title"
-		  content="itFlies GmbH | Businessportale für SAP Business One" />
-
-	<meta property="og:description"
-		  content="Wir entwickeln massgeschneiderte Businessportale für SAP Business One. Für Mitarbeitende, Kunden und Geschäftspartner – abgestimmt auf Ihre Prozesse, mobil nutzbar und bei Bedarf offlinefähig." />
-
-	<meta content="https://itflies.ch/assets/images/home.jpg" property="og:image"/>
-	<meta content="https://itflies.ch" property="og:url"/>
-	<!-- END Open Graph-Tags für Social Media Integration -->
-	<!-- Inline-Styles (jetzt erlaubt durch CSP) -->
-	<style>
-		@media (max-width: 600px) {
-          footer nav:not(.footer-nav) {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-          }
-
-          footer nav:not(.footer-nav) a {
-            display: block;
-            margin: 3px 0;
-          }
-        }
-	</style>
-	<!-- CSS-Dateien -->
-	<link href="assets/css/main.css" rel="stylesheet"/>
-	<link href="assets/css/mobile.css" rel="stylesheet"/>
-	<link href="assets/css/opensans.css" rel="stylesheet"/>
-	<link href="assets/css/fontawesome.css" rel="stylesheet"/>
-	<!-- Favicon und Manifest -->
-	<link href="/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link href="https://www.itflies.ch/" rel="canonical">
-	<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-	<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
-	<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-	<link href="manifest.json" rel="manifest"/>
-	<meta content="#ffffff" name="msapplication-TileColor"/>
-	<meta content="assets/images/ms-icon-144x144.png" name="msapplication-TileImage"/>
-	<meta content="#ffffff" name="theme-color"/>
-	<!-- JS -->
-	<script defer="" src="assets/js/fontawesome.js"></script>
-	<!-- JSON-LD Schema für Organisation -->
+	<!-- Strukturierte Daten: Organization & LocalBusiness -->
 	<script type="application/ld+json">
-		{
-			"@context": "https://schema.org",
-			"@type": "Organization",
-			"name": "itFlies GmbH",
-			"url": "https://www.itflies.ch",
-			"logo": "https://www.itflies.ch/assets/images/home.png",
-			"sameAs": [
-				"https://www.linkedin.com/company/itflies-gmbh/"
-			]
-		}
+	{
+		"@context": "https://schema.org",
+		"@type": ["Organization", "ProfessionalService"],
+		"name": "itFlies GmbH",
+		"url": "https://www.itflies.ch/",
+		"logo": "https://www.itflies.ch/assets/images/home.png",
+		"description": "Entwicklung massgeschneiderter Businessportale und Prozesslösungen mit Schwerpunkt SAP Business One in der Schweiz.",
+		"founder": {
+			"@type": "Person",
+			"name": "Philipp Knecht"
+		},
+		"vatID": "CHE-203.974.891",
+		"duns": "48-013-1770",
+		"email": "info@itflies.ch",
+		"telephone": "+41565258812",
+		"address": {
+			"@type": "PostalAddress",
+			"streetAddress": "Dorfstrasse 26",
+			"postalCode": "5465",
+			"addressLocality": "Mellikon",
+			"addressCountry": "CH"
+		},
+		"areaServed": ["CH", "DE", "AT"]
+	}
 	</script>
-	<!-- JavaScript für E-Mail-Auflösung -->
+
+	<!-- Strukturierte Daten: FAQPage -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": [
+			{
+				"@type": "Question",
+				"name": "Fallen für unsere Mitarbeitenden, Kunden oder Partner laufende Portal-Benutzerlizenzen an?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Für unsere Portallösungen fallen seitens itFlies keine nutzerbasierten Lizenzgebühren pro Anwender an. Allfällig erforderliche SAP-Lizenzen hängen vom jeweiligen Einsatzszenario ab und sind direkt mit Ihrem SAP-Partner zu prüfen."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Können die Businessportale direkt in SAP Business One integriert werden?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Ja. Unser modulares Framework ist auf die direkte Anbindung an SAP Business One ausgelegt und lässt sich per REST-API auch mit weiteren ERP- oder Umsystemen verbinden."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Wo werden die Portale gehostet und betrieben?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Unsere Webportale können flexibel auf Ihrer eigenen Serverinfrastruktur (On-Premises oder eigene Cloud) betrieben werden – für volle Datenhoheit intern wie extern."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Funktionieren die Portale auch auf Smartphones, Tablets und offline?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Ja. Alle Portale werden als moderne Progressive Web Apps (PWA) entwickelt, laufen plattformunabhängig im Browser und unterstützen bei Bedarf ausgewählte Offline-Funktionen."
+				}
+			}
+		]
+	}
+	</script>
 </head>
 <body id="top">
-<!-- Navigation Menu -->
-<nav class="navbar" id="nav">
-	<!-- Hamburger Navigation Menu für Mobile-->
-	<div aria-label="Menü öffnen/schliessen" class="hamburger" id="hamburger">
-		<span></span>
-		<span></span>
-		<span></span>
-	</div>
-	<div class="home">
-		<a class="logo" href="#top">
-			<img alt="Icon itFlies GmbH" class="logo-icon" src="assets/images/home.png"/>
-		</a>
-		<span class="logo-mobile-text">itFlies GmbH</span>
-	</div>
-	<div class="contact-icon">
-		<a aria-label="Kontakt aufnehmen" href="#contact">
-			<!-- <span class="icon email fa-envelope"></span> -->
-			<i class="icon contact fa-solid fa-contact-card"></i>
-		</a>
-	</div>
-	<ul class="container" id="menu"><li></li><li class="desktop"><a href="#services">Leistungen</a></li><li class="desktop"><a href="#portal">Portale</a></li><li class="desktop"><a href="#demo">Portal-Demo</a></li><li class="desktop"><a href="#references">Referenzen</a></li><li class="desktop"><a href="#about">Über uns</a></li><li class="desktop contact-button"><a href="#contact">Kontakt</a></li><li></li></ul>
-</nav>
-<main class="content">
-	<a class="logo" href="#top">
-		<img alt="itFlies" class="logo" src="assets/images/logo/logo.png"/>
-		<span class="logo-mobile-text">itFlies GmbH</span>
-	</a>
-	<!-- Home - Top -->
-	<section>
-		<div class="wrapper first">
-			<article class="container">
-				<header class="hero">
-					<p class="hero-kicker">
-						Wir bringen Ihre IT zum Fliegen
-					</p>
+	<a class="skip-link" href="#main-content">Direkt zum Inhalt springen</a>
 
-					<h1 class="hero-title">
-						Businessportale, die Ihre Prozesse vereinfachen.
-					</h1>
-
-					<p class="hero-subtitle">
-						Wir entwickeln massgeschneiderte Webanwendungen, die Geschäftsprozesse digitalisieren, bestehende Systeme verbinden und die Zusammenarbeit mit Mitarbeitenden, Kunden und Lieferanten erleichtern.
-					</p>
-
-					<div class="hero-services">
-						<div class="hero-card">
-							<h2 class="hero-card-title">
-								Individuelle Businessportale
-							</h2>
-							<p class="hero-card-text">
-								<strong>
-									Ein Portal. Vielfältige Möglichkeiten.
-								</strong><br>
-								Ob für interne Abläufe oder die Zusammenarbeit
-								mit Kunden und Lieferanten – wir entwickeln
-								Businessportale, die sich flexibel an Ihre
-								Geschäftsprozesse anpassen.
-							</p>
-						</div>
-
-						<div class="hero-card">
-							<h2 class="hero-card-title">
-								Prozesse einfach digitalisieren
-							</h2>
-							<p class="hero-card-text">
-								<strong>
-									Weniger Aufwand. Mehr Effizienz.
-								</strong><br>
-								Wir vermeiden Medienbrüche, automatisieren
-								wiederkehrende Aufgaben und verbinden
-								bestehende Systeme – mit intuitiven
-								Anwendungen für Desktop, Tablet und Smartphone.
-							</p>
-						</div>
-					</div>
-
-					<div class="hero-integration">
-						<br>
-						<h2 class="hero-integration-title">
-							Nahtlos in SAP Business One integriert.
-						</h2>
-						<p class="hero-integration-text">
-							Unsere Businessportale erweitern SAP Business One um individuelle Funktionen und unterstützen durchgängige Geschäftsprozesse.
-						</p>
-					</div>
-
-					<div class="hero-buttons-container">
-						<button class="btn btn-secondary" id="btn-anfrage">
-							Portalprojekt besprechen
-						</button>
-					</div>
-				</header>
-			</article>
-		</div>
-	</section>
-</main>
-
-<section id="services">
-	<div class="wrapper style2">
-		<article class="container">
-			<header>
-				<h2>Unsere Leistungen</h2>
-				<p class="custom-p">
-					Wir erweitern SAP Business One mit individuellen
-					Businessportalen und machen Geschäftsprozesse
-					einfacher, effizienter und ortsunabhängig zugänglich.
-				</p>
-			</header>
-
-			<div class="row">
-				<!-- Businessportale -->
-				<div class="tile">
-					<section class="box services">
-						<i class="icon featured fa-solid fa-window-maximize"></i>
-						<br>
-						<h3>Individuelle Businessportale</h3>
-						<p>
-							Ob für Mitarbeitende, Kunden oder
-							Geschäftspartner – wir entwickeln
-							massgeschneiderte Lösungen, die
-							Informationen und Funktionen
-							bedarfsgerecht bereitstellen.
-						</p>
-					</section>
-				</div>
-
-				<!-- Geschäftsprozesse -->
-				<div class="tile">
-					<section class="box services">
-						<i class="icon featured fa-solid fa-gears"></i>
-						<br>
-						<h3>Digitalisierung von Geschäftsprozessen</h3>
-						<p>
-							Vom Angebot über die Auftragsabwicklung, Aktivitäten und
-							Zeiterfassung bis zur Abrechnung: Wir digitalisieren Ihre
-							individuellen Abläufe durchgängig.
-						</p>
-					</section>
-				</div>
-
-				<!-- Integration -->
-				<div class="tile">
-					<section class="box services">
-						<i class="icon featured fa-solid fa-link"></i>
-						<br>
-						<h3>Integration und Weiterentwicklung</h3>
-						<p>
-							Unsere Lösung ist direkt in SAP Business One integriert und lässt
-							sich bei Bedarf per API an weitere Systeme anbinden. Wir begleiten
-							Sie von der Analyse über die Umsetzung bis zum laufenden Betrieb.
-						</p>
-					</section>
-				</div>
-			</div>
-		</article>
-	</div>
-</section>
-
-<!-- Portallösungen -->
-
-<section id="portal">
-	<div class="wrapper style3">
-		<article class="container">
-			<header>
-				<h2>Portallösungen</h2>
-				<p class="custom-p">
-					Unsere modularen Businessportale vernetzen Systeme,
-					Anwendungen und Nutzer auf einer zentralen Plattform.
-					Sie definieren Ihre Anforderungen, wir integrieren
-					Ihre Umsysteme passgenau.
-				</p>
-				<p class="custom-p">
-					Ob Desktop, Tablet oder Smartphone – unsere Portale
-					sind auf allen gängigen Geräten und Betriebssystemen
-					wie Windows, macOS, Linux, Android und iOS nutzbar.
-					Als Progressive Web App (PWA) bieten sie ein modernes,
-					app-ähnliches Nutzungserlebnis direkt im Browser – ganz ohne
-					aufwendige Installation über App-Stores.
-				</p>
-				<p class="custom-p">
-					Dank moderner Single Page Application (SPA)-Architektur
-					erfolgt die Navigation ohne vollständiges Neuladen
-					der Seite – für eine schnelle und flüssige Bedienung.
-				</p>
-
-			</header>
-
-			<div>
-				<div class="row">
-					<!-- Einsatzmöglichkeiten -->
-					<div class="tile-big">
-						<section class="box portal">
-							<i class="icon featured fa-solid fa-gears"></i>
-							<br>
-							<h3>Einsatzmöglichkeiten unserer Businessportale</h3>
-							<ul>
-								<li>
-									<h6>Vertrieb und Auftragsabwicklung</h6>
-									<p>
-										Angebote erstellen, Bestellungen
-										erfassen und Aufträge sowie
-										Rechnungen einsehen.
-									</p>
-								</li>
-								<li>
-									<h6>Kunden- und Partnermanagement</h6>
-									<p>
-										Geschäftspartner verwalten,
-										Aktivitäten dokumentieren und
-										die Zusammenarbeit mit Kunden,
-										Lieferanten und Dienstleistern
-										vereinfachen.
-									</p>
-								</li>
-								<li>
-									<h6>Produktion und Lager</h6>
-									<p>
-										Produktionsabläufe unterstützen,
-										Warenbewegungen erfassen und
-										Chargen sowie Bestände verwalten.
-									</p>
-								</li>
-								<li>
-									<h6>Qualitäts- und Zertifikatsmanagement</h6>
-									<p>
-										Zertifikate verwalten, Fristen
-										überwachen und externe
-										Zertifizierungssysteme einbinden.
-									</p>
-								</li>
-								<li>
-									<h6>Zeit- und Leistungserfassung</h6>
-									<p>
-										Arbeitszeiten und Leistungen
-										einfach erfassen und direkt
-										in die nachgelagerten
-										Geschäftsprozesse übernehmen.
-									</p>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-
-				<div class="row">
-					<!-- Vorteile -->
-					<div class="tile-big">
-						<section class="box portal">
-							<i class="icon featured fa-solid fa-thumbs-up"></i>
-							<br>
-							<h3>Ihre Vorteile mit unseren Businessportalen</h3>
-							<ul>
-								<li>
-									<h6>Effiziente Geschäftsprozesse</h6>
-									<p>
-										Automatisierte Abläufe und
-										Self-Service-Funktionen reduzieren
-										manuellen Aufwand, vermeiden
-										Medienbrüche und steigern
-										die Produktivität.
-									</p>
-								</li>
-								<li>
-									<h6>Nahtlose Integration</h6>
-									<p>
-										Direkte Anbindung an SAP Business One
-										und bei Bedarf an weitere Systeme.
-										Bestehende Daten und Prozesse
-										werden gezielt eingebunden.
-									</p>
-								</li>
-								<li>
-									<h6>Flexible Benutzer- und Rechteverwaltung</h6>
-									<p>
-										Rollenbasierte Zugriffsrechte
-										stellen sicher, dass Mitarbeitende,
-										Kunden und Geschäftspartner
-										nur die für sie vorgesehenen
-										Informationen und Funktionen erhalten.
-									</p>
-								</li>
-								<li>
-									<h6>Mobil und plattformunabhängig</h6>
-									<p>
-										Moderne Progressive Web Apps
-										ermöglichen eine intuitive,
-										app-ähnliche Nutzung auf
-										Desktop, Tablet und Smartphone –
-										direkt über den Browser.
-									</p>
-								</li>
-								<li>
-									<h6>Offline-Funktionen nach Bedarf</h6>
-									<p>
-										Für geeignete Anwendungsfälle
-										können ausgewählte Funktionen
-										auch ohne aktive Internetverbindung
-										genutzt werden.
-									</p>
-								</li>
-								<li>
-									<h6>Mehrsprachigkeit</h6>
-									<p>
-										Mehrsprachige Benutzeroberflächen
-										mit kundenspezifischen Übersetzungen.
-										Bereits unterstützte Sprachen:
-									</p>
-									<div class="language-list">
-										<span class="lang-badge">DE</span>Deutsch
-										<span class="lang-badge">FR</span>Français
-										<span class="lang-badge">EN</span>English
-										<span class="lang-badge">IT</span>Italiano
-										<span class="lang-badge">ES</span>Español
-										<span class="lang-badge">PL</span>Polski
-									</div>
-									<p>
-										Weitere Sprachen können
-										bei Bedarf ergänzt werden.
-									</p>
-								</li>
-								<li>
-									<h6>Sicherheit und Datenschutz</h6>
-									<p>
-										Sichere Authentifizierung,
-										rollenbasierte Zugriffe und
-										eine auf Ihre Infrastruktur
-										abgestimmte Bereitstellung
-										unterstützen den Schutz Ihrer Daten.
-									</p>
-								</li>
-								<li>
-									<h6>Flexible Bereitstellung</h6>
-									<p>
-										Betrieb auf Ihrer eigenen
-										Serverinfrastruktur – für die
-										interne Nutzung oder mit
-										gesichertem externem Zugriff.
-									</p>
-								</li>
-								<li>
-									<h6>Transparente Kosten</h6>
-									<p>
-										Keine Benutzerlizenzen für
-										unsere Portallösungen.
-										Nachvollziehbare Entwicklungs-
-										und Wartungskosten sorgen
-										für Planungssicherheit.
-									</p>
-								</li>
-								<li>
-									<h6>Eigenes, modulares Framework</h6>
-									<p>
-										Unsere Portale basieren auf
-										einem selbst entwickelten Framework.
-										Die modulare Architektur ermöglicht
-										individuelle Erweiterungen,
-										kurze Entscheidungswege und
-										eine kontinuierliche Weiterentwicklung.
-									</p>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-			</div>
-		</article>
-	</div>
-</section>
-<!-- Praxisbeispiel -->
-
-<section id="demo">
-	<div class="wrapper style2">
-		<article class="container">
-			<header>
-				<h2>Portal Demo</h2>
-			</header>
-<!--								<div class="row">-->
-<!--							<div class="tile-big">-->
-<!--								<section class="box portal" id="demo">-->
-<!--									<i class="icon featured fa-solid fa-television"></i>-->
-
-			<h3>Businessportal in der Praxis</h3>
-			<p>
-				Für die KALT AG haben wir einen
-				CAD-Angebots-Kalkulator entwickelt,
-				der die Angebotserstellung durch
-				automatisierte Berechnungen und
-				die direkte Integration in
-				SAP Business One vereinfacht.
-				<br>
-				<br>
-				Die Umsetzung erfolgte in Zusammenarbeit
-				mit unseren Partnern DATA UNIT AG
-				und Cadwork Holz AG.
-				<br>
-				<br>
-				<em>
-					Das Demovideo wurde von der
-					DATA UNIT AG (ehemals Itegrity AG)
-					erstellt und steht uns zur
-					Nutzung zur Verfügung.
-				</em>
-			</p>
-
-			<div class="youtube-placeholder" id="yt-placeholder">
-				<img
-						alt="CAD-Angebots-Kalkulator der KALT AG – Videovorschau"
-						class="youtube-thumbnail"
-						src="assets/images/youtube/video-thumbnail-cad-angebots-kalkulator.jpg">
-				<button class="play-button"
-						aria-label="Demovideo abspielen">
-					▶
-				</button>
-			</div>
-			<!--					</section>-->
-			<!--				</div>-->
-			<!--			</div>-->
-		</article>
-	</div>
-</section>
-
-<!-- Technologie -->
-
-<section id="technologies">
-	<div class="wrapper style3">
-		<article class="container">
-			<header>
-				<h2>Technologien</h2>
-				<p class="custom-p">
-					Bewährte Webtechnologien, Microsoft .NET und
-					die direkte Anbindung an SAP Business One
-					bilden die Grundlage unserer individuell
-					entwickelten Businessportale.
-				</p>
-			</header>
-
-			<div class="row">
-				<!-- Frontend -->
-				<div class="tile-middle">
-					<section class="box technologies">
-						<div style="display: flex; justify-content: center; align-items: center;">
-							<i class="icon featured fa-solid fa-desktop"
-							   style="margin-right: 15px;"></i>
-							<i class="icon featured fa-solid fa-mobile-screen"></i>
-						</div>
-						<br>
-						<h3>Frontend</h3>
-						<ul>
-							<li><a class="link" href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">CSS</a></li>
-							<li><a class="link" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">HTML</a></li>
-							<li><a class="link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">JavaScript</a></li>
-							<li><a class="link" href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer">TypeScript</a></li>
-						</ul>
-					</section>
-				</div>
-
-				<!-- Backend -->
-				<div class="tile-middle">
-					<section class="box technologies">
-						<i class="icon featured fa-solid fa-server"></i>
-						<br>
-						<h3>Backend</h3>
-						<ul>
-							<li><a class="link" href="https://www.iis.net/" target="_blank" rel="noopener noreferrer">Microsoft IIS</a></li>
-							<li><a class="link" href="https://www.microsoft.com/en-us/sql-server/" target="_blank" rel="noopener noreferrer">Microsoft SQL Server</a></li>
-							<li><a class="link" href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer">C#</a></li>
-							<li><a class="link" href="https://dotnet.microsoft.com/" target="_blank" rel="noopener noreferrer">.NET</a></li>
-							<li><a class="link" href="https://restfulapi.net/" target="_blank" rel="noopener noreferrer">REST-API</a></li>
-						</ul>
-					</section>
-				</div>
-			</div>
-		</article>
-	</div>
-</section>
-
-<!-- Referenzen -->
-<section id="references">
-	<div class="wrapper style2">
-		<article class="container">
-			<header>
-				<h2>Referenzen</h2>
-				<p class="custom-p">Ein Auszug aus unseren Projekten: SAP-Business-One-Portale, ERP-Integrationen und weitere individuelle Business-Anwendungen.</p>
-			</header>
-			<div>
-				<!-- Bardini-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="bar">
-<span class="image">
-<a href="https://www.bardiniverde.ch/" target="_blank">
-<img alt="Logo Bardini &amp; Verde" src="assets/images/references/logo_bardini.png" title="Bardini &amp; Verde">
-</a>
-</span>
-							<ul class="solutions">
-								<li>
-									<span class="category">Partnerportal (SAP Business One):</span>
-									<ul>
-										<li>Aktivitätenmanagement
-											<ul>
-												<li>Zusammenarbeit mit externen Partnern</li>
-											</ul>
-										</li>
-										<li>Zertifikatsmanagement
-											<ul>
-												<li>Automatische Zertifikatserneuerung</li>
-												<li>AgriPlace-Integration</li>
-											</ul>
-										</li>
-										<li>Kampagnenmanagement</li>
-										<li>Dokumentenzugriff</li>
-										<li>Direkte Integration in SAP Business One</li>
-									</ul>
-								</li>
-								<li>
-									<span class="category">SAP Business One Add-ons:</span>
-									<ul>
-										<li>Containerdisposition</li>
-										<li>Projektübersicht</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- BoFru-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="bof">
-<span class="image">
-<a href="https://www.bofruag.ch/" target="_blank">
-<img alt="Logo BoFru AG" src="assets/images/references/logo_bofru.png" title="BoFru AG">
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Produktionsportal:</span>
-									<ul>
-										<li>Sortierung von Obst</li>
-										<li>Chargenbasierte Bestandsführung (SAP unabhängig)</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Diahem-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="dia">
-<span class="image">
-<a href="https://www.diahem.com/" target="_blank">
-<img alt="Logo DiaHem AG" src="assets/images/references/logo_diahem.png" title="DiaHem AG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Businessportal (Portal):</span>
-									<ul>
-										<li>Intralogistik-System</li>
-										<li>SAP B1 Integration</li>
-									</ul>
-								</li>
-								<li><span class="category">SAP Business One Add-ons:</span>
-									<ul>
-										<li>Chargenverwaltung</li>
-										<li>Lotmanager</li>
-										<li>Ankündigungsmanager</li>
-										<li>Materialbedarfsplanung</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Emmenegger-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="feg">
-<span class="image">
-<a href="https://www.emmeneggerag.ch/" target="_blank">
-<img alt="Logo Felix Emmenegger AG" src="assets/images/references/logo_emmenegger.png" title="Felix Emmenegger AG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Businessportal (ProvSys):</span>
-									<ul>
-										<li>Provisionssystem</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Hedin-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="hed">
-<span class="image">
-<a href="https://www.hedinautomotive.ch/" target="_blank">
-<img alt="Logo Hedin Automotive Schweiz AG" src="assets/images/references/logo_hedin.png" title="Hedin Automotive Schweiz AG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Businessportal (PRS-Portal):</span>
-									<ul>
-										<li>Provisionssystem</li>
-									</ul>
-								</li>
-								<li><span class="category">Businessportal (RPT-Portal):</span>
-									<ul>
-										<li>Retail Planning Tool</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- HPW-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="hpw">
-<span class="image">
-<a href="https://www.hpwag.com/" target="_blank">
-<img alt="Logo HPW AG" src="assets/images/references/logo_hpw.png" title="HPW AG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li>
-									<span class="category">Businessportal (SAP Business One):</span>
-									<ul>
-										<li>CRM und Kundenbetreuung</li>
-										<li>Lead- und Geschäftspartnerverwaltung</li>
-										<li>Reklamationsmanagement</li>
-										<li>Projektmanagement</li>
-										<li>Zusammenarbeit mit externen Partnern</li>
-										<li>Direkte Integration in SAP Business One</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Jungheinrich-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="jun">
-<span class="image">
-<a href="https://www.jungheinrich.ch/" target="_blank">
-<img alt="Logo Jungheinrich AG" src="assets/images/references/logo_jungheinrich.png" title="Jungheinrich AG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Businessportal (Online-Konfigurator):</span>
-									<ul>
-										<li>Produktekonfigurator</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Kalt AG-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="klt">
-<span class="image">
-<a href="https://www.kaltag.ch/" target="_blank">
-<img alt="Logo Kalt AG" src="assets/images/references/logo_kalt.png" title="Kalt AG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Kundenportal (Portal):</span>
-									<ul>
-										<li>Angebote, Aufträge und Rechnungen</li>
-										<li>CAD-Angebots-Kalkulator</li>
-										<li>Zuschnitt-Angebots-Kalkulator</li>
-										<li>SAP B1 Integration</li>
-										<li>K-pik Integration</li>
-									</ul>
-								</li>
-								<li><span class="category">Zeiterfassungsportal (Time):</span>
-									<ul>
-										<li>Leistungserfassung</li>
-										<li>SAP B1 Integration</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Mühldorfer-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references">
-<span class="image">
-<a href="https://www.muehldorfer.com/" target="_blank">
-<img alt="Logo Mühldorfer GmbH &amp; Co. KG" src="assets/images/references/logo_muehldorfer.png" title="Mühldorfer GmbH &amp; Co. KG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Portal:</span>
-									<ul>
-										<li>Bettwaren Konfigurator</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Otto Rohrunterhalt GmbH-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="oru">
-<span class="image">
-<a href="https://www.otto-rohrunterhalt.ch/" target="_blank">
-<img alt="Logo Otto Rohrunterhalt GmbH" src="assets/images/references/logo_otto_rohrunterhalt.png " title="Otto Rohrunterhalt GmbH"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">Businessportal (Serviceportal):</span>
-									<ul>
-										<li>Serviceanfragen</li>
-										<li>SAP B1 Integration</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-				<!-- Ruedersäge AG-->
-				<div class="row">
-					<div class="tile-big">
-						<section class="box references" id="rue">
-<span class="image">
-<a href="https://www.ruedersaege.ch/" target="_blank">
-<img alt="Logo Ruedersäge AG" src="assets/images/references/logo_ruedersaege.png " title="Ruedersäge AG"/>
-</a>
-</span>
-							<ul class="solutions">
-								<li><span class="category">SAP Business One Add-ons:</span>
-									<ul>
-										<li>Rundholz-Import</li>
-										<li>Anbindung Telefonanlage</li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-			</div>
-		</article>
-	</div>
-</section>
-<!-- Partner -->
-<section id="partner">
-	<div class="wrapper style3">
-		<article class="container">
-			<header>
-				<h2>Partner</h2>
-				<p class="custom-p">Wir kooperieren mit den folgenden Partnerfirmen:</p>
-			</header>
-			<div>
-				<div class="row">
-					<!-- DATA-UNIT-->
-					<div class="tile">
-						<section class="box partner">
-<span class="image">
-<a href="https://www.dataunit.ch/" target="_blank">
-<img alt="Logo Data Unit AG" src="assets/images/partner/logo_data_unit.png" title="DATA UNIT AG"/>
-<br/>
-</a>
-</span>
-							<p>Die DATA UNIT AG ist das Schweizer Competence Center für starke KMU Lösungen von
-								SAP.
-							</p></section>
-					</div>
-					<!-- MTF-->
-					<div class="tile">
-						<section class="box partner">
-<span class="image">
-<a href="https://www.b1-consulting.ch/" target="_blank">
-<img alt="Logo MTF" src="assets/images/partner/logo_mtf.png" title="MTF B1 Consulting AG"/>
-<br/>
-</a>
-</span>
-							<p> Die MTF B1 Consulting AG ist spezialisierter Partner für Beratung, Implementierung und Betreuung von SAP Business One-Lösungen.</p>
-						</section>
-					</div>
-				</div>
-			</div>
-		</article>
-	</div>
-</section>
-<!-- Über Uns-->
-<section id="about">
-	<div class="wrapper style2">
-		<article class="container">
-			<header>
-				<h2>Über uns</h2>
-				<p class="custom-p">itFlies GmbH entwickelt und betreut individuelle Webportale mit Schwerpunkt SAP Business One. Wir verbinden technisches Know-how mit einem praxisnahen Verständnis für Geschäftsprozesse und setzen auf langfristige, direkte Zusammenarbeit.</p>
-			</header>
-			<div class="row">
-				<!-- Philipp -->
-				<div class="tile">
-					<section class="box about">
-<span class="image">
-<img alt="Foto Philipp Knecht" src="assets/images/about/knp.png" style="border-radius: 10px;"/>
-<br/>
-</span>
-						<h3>Philipp Knecht</h3>
-						<h6>Inhaber und Lead Developer</h6>
-						<br/>
-						<p>Philipp, Gründer der itFlies GmbH, ist ein erfahrener Softwareentwickler mit einem
-							tiefen Verständnis für Geschäftsprozesse und massgeschneiderte IT-Lösungen.
-							Seine Leidenschaft für innovative Technologien und sein Gespür für effiziente
-							Architekturen treiben die Entwicklung leistungsstarker Software voran.
-						</p>
-					</section>
-				</div>
-				<!-- Marco -->
-				<div class="tile">
-					<section class="box about">
-<span class="image">
-<img alt="Foto Marco Koster" src="assets/images/about/kom.png" style="border-radius: 10px;"/>
-<br/>
-</span>
-						<h3>Marco Koster</h3>
-						<h6>Projektleiter & Business Analyst</h6>
-						<br/>
-						<p>Marco ist ein erfahrener Projektleiter und Business Analyst mit einem ausgeprägten Gespür für
-							strukturierte Abläufe und nachhaltige Kundenlösungen. Seine Stärke liegt darin, komplexe
-							geschäftliche Anforderungen präzise zu erfassen und zielgerichtet in erfolgreiche IT-Projekte
-							zu übersetzen.
-						</p>
-					</section>
-				</div>
-
-			</div>
-		</article>
-	</div>
-</section>
-<!-- Kontakt -->
-<section id="contact">
-	<div class="wrapper style4">
-		<article class="container">
-			<header>
-				<i class="icon featured fa-solid fa-contact-card"></i>
-				<h5>Kontakt</h5>
-				<p class="contact-p">
-					Fragen oder Interesse? Wir freuen uns auf Ihre Nachricht.<br/>
-					<br/>
-					E-Mail<br/>
-					<span class="email-link contact-email"></span><br/>
-				</p>
-				<p class="contact-p">
-					Telefon<br/>
-					<span class="phone-link contact-phone"></span>
-				</p>
-				<div class="hero-buttons-container">
-					<button class="btn btn-secondary" id="btn-kontakt">
-						Jetzt Anfrage senden
-					</button>
-				</div>
-				<br/>
-				<p class="contact-a">Wir antworten in der Regel innerhalb eines Arbeitstags.</p>
-				<br/>
-				<i class="icon featured fa-solid fa-building"></i><br/>
-				<br/>
-				<h3 class="contact-h3">Adresse</h3>
-				<p class="contact-p">Dorfstrasse 26<br/>
-					5465 Mellikon<br/>
-					Schweiz<br/>
-				</p>
-				<br/>
-				<h3 class="contact-h3">Anfahrtsplan <i class="fa-solid fa-map-marker-alt map-marker" id="map-marker"></i></h3>
-				<p class="contact-p">
-					Für die Anfahrt verwenden Sie bitte Dorfstrasse 66, 5465 Mellikon.<br/>
-					Unser Büro befindet sich in unmittelbarer Nähe zum Bahnhof (ca. 2 Minuten zu Fuss).
-				</p><br/>
-				<div class="map-container">
-					<a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Dorfstrasse+66,+5465+Mellikon,+Schweiz" target="_blank">
-						<img alt="Standort itFlies GmbH" class="map-image" src="assets/images/map/map-itflies.png"/>
-						<div class="map-overlay">In Google Maps öffnen</div>
-					</a>
-				</div>
-			</header>
-		</article>
-	</div>
-</section>
-<!-- Impressum -->
-<section id="impressum">
-	<div class="wrapper style2">
-		<article class="container">
-			<i class="icon featured fa-solid fa-file-alt"></i>
-			<h3>Impressum / Firmensitz</h3><br/>
-			<h4>itFlies GmbH</h4><br/>
-			<p>Hueb 123<br/>
-				5465 Mellikon<br/>
-				Schweiz<br/>
-				E-Mail: <span class="email-link"></span><br/>
-				Vertreten durch: Philipp Knecht<br/>
-				UID: CHE-203.974.891<br/>
-				DUNS: 48-013-1770<br/>
-			</p>
-			<br/>
-			<br/>
-			<i class="icon featured fa-solid fa-building"></i>
-			<br/>
-			<h3>Büro / Besucheradresse</h3><br/>
-			<p>Dorfstrasse 26<br/>
-				5465 Mellikon<br/>
-				Schweiz<br/>
-			</p>
-		</article>
-	</div>
-</section>
-<!-- Nachhaltigkeitserklärung -->
-<section id="nachhaltigkeit">
-	<div class="wrapper style3">
-		<article class="container">
-			<header>
-				<i class="icon featured fa-solid fa-leaf"></i>
-				<h3>Nachhaltigkeitserklärung</h3>
-				<h4>Verantwortliche Stelle / Sitz:</h4>
-				<p>
-					itFlies GmbH<br/>
-					Hueb 123<br/>
-					5465 Mellikon<br/>
-					Schweiz<br/>
-					Ansprechperson: Philipp Knecht<br/>
-					Büro / Korrespondenz / Kontakt: Dorfstrasse 26, 5465 Mellikon
-					E-Mail: <span class="email-link"></span>
-				</p>
-				<h4>Unser Engagement</h4>
-				<p>
-					Nachhaltigkeit ist für uns ein zentraler Bestandteil unseres unternehmerischen Handelns.
-					Wir streben danach, ökologische, soziale und ökonomische Aspekte in Einklang zu bringen.
-					Dabei setzen wir auf ressourcenschonende Prozesse, verantwortungsvollen Umgang mit Energie
-					und Materialien sowie auf langfristige Partnerschaften.
-				</p>
-				<h4>Umsetzung im Unternehmen</h4>
-				<p>
-					Wir achten auf einen sparsamen Energieverbrauch, bevorzugen digitale Arbeitsprozesse zur
-					Reduzierung von Papierverbrauch und wählen Partner und Dienstleister unter Berücksichtigung
-					nachhaltiger Kriterien aus. Unsere Serverinfrastruktur basiert auf energieeffizienten
-					Lösungen.
-				</p>
-				<h4>Produkte und Dienstleistungen</h4>
-				<p>
-					Unsere Softwarelösungen werden so entwickelt, dass sie möglichst ressourcenschonend
-					betrieben werden können.
-					Durch optimierte Technologien unterstützen wir unsere Kunden dabei, Energie und Ressourcen
-					effizient einzusetzen.
-					Unser Standard-Framework ist gezielt ressourcenschonend aufgebaut: Es lädt beispielsweise
-					nur tatsächlich benötigte Daten.
-					Dies trägt nicht nur zu schnelleren Antwortzeiten bei, sondern verringert auch den Bedarf an
-					Rechenleistung
-					und reduziert damit den Energieverbrauch.
-				</p>
-				<h4>Verantwortung und kontinuierliche Verbesserung</h4>
-				<p>
-					Nachhaltigkeit verstehen wir als kontinuierlichen Prozess. Wir überprüfen regelmässig unsere
-					Aktivitäten
-					und passen unsere Massnahmen an neue Anforderungen und Möglichkeiten an. Anregungen und
-					Hinweise
-					zur Verbesserung unserer Nachhaltigkeitsleistung nehmen wir gerne entgegen.
-				</p>
-				<h4>Kontakt</h4>
-				<p>
-					Wenn Sie Fragen oder Anregungen zu unserem Nachhaltigkeitsengagement haben, können Sie sich
-					gerne an uns wenden: siehe Kontaktangaben oben.
-				</p>
-			</header>
-			<!-- <p><small>Letzte Aktualisierung: 28.04.2025</small></p> -->
-		</article>
-	</div>
-</section>
-<!-- informationssicherheit-->
-
-<section id="informationssicherheit">
-	<div class="wrapper style2">
-		<article class="container">
-			<header>
-				<i class="icon featured fa-solid fa-lock"></i>
-				<h3>Informationssicherheit</h3>
-				<p>
-					Der verantwortungsvolle Umgang mit Informationen
-					und Daten ist für uns selbstverständlich.
-					Wir setzen angemessene technische und
-					organisatorische Sicherheitsmassnahmen ein,
-					um Vertraulichkeit, Integrität und
-					Verfügbarkeit zu schützen.
-				</p>
-				<p>
-					Sicherheitsanforderungen berücksichtigen wir
-					bereits bei der Entwicklung unserer
-					Businessportale und überprüfen unsere
-					Schutzmassnahmen regelmässig.
-				</p>
-			</header>
-		</article>
-	</div>
-</section>
-
-<section id="datenschutz">
-	<div class="wrapper style3">
-		<article class="container">
-			<header>
-				<i class="icon featured fa-solid fa-file-shield"></i>
-				<h3>Datenschutzerklärung</h3>
-
-				<p>
-					Der Schutz Ihrer Personendaten ist uns wichtig.
-					In dieser Datenschutzerklärung informieren wir
-					Sie darüber, wie wir Personendaten beim Besuch
-					unserer Website und bei der Kontaktaufnahme
-					bearbeiten.
-				</p>
-
-				<h4>Verantwortliche Stelle</h4>
-				<p>
-					itFlies GmbH<br>
-					Dorfstrasse 26<br>
-					5465 Mellikon<br>
-					Schweiz<br>
-					Ansprechperson: Philipp Knecht<br>
-					E-Mail: <span class="email-link"></span>
-				</p>
-
-				<h4>Bearbeitung von Personendaten</h4>
-				<p>
-					Wir bearbeiten Personendaten, soweit dies
-					für den Betrieb unserer Website, die
-					Bearbeitung von Anfragen oder die
-					Erbringung unserer Dienstleistungen
-					erforderlich ist. Dazu gehören insbesondere
-					technische Zugriffsdaten sowie Angaben,
-					die Sie uns freiwillig übermitteln.
-				</p>
-				<p>
-					Wir verwenden diese Daten ausschliesslich
-					für die jeweiligen Zwecke und bewahren
-					sie nur so lange auf, wie dies erforderlich
-					ist oder gesetzliche Pflichten bestehen.
-				</p>
-
-				<h4>Hosting und Sicherheit</h4>
-				<p>
-					Unsere Website wird über
-					<a class="link"
-					   href="https://pages.github.com/"
-					   target="_blank"
-					   rel="noopener noreferrer">GitHub Pages</a>
-					bereitgestellt. Zusätzlich nutzen wir
-					<a class="link"
-					   href="https://www.cloudflare.com/privacypolicy/"
-					   target="_blank"
-					   rel="noopener noreferrer">Cloudflare</a>
-					zur sicheren und zuverlässigen Auslieferung
-					unserer Website.
-				</p>
-				<p>
-					Dabei können technische Daten wie IP-Adresse,
-					Browserinformationen und Zugriffszeitpunkt
-					verarbeitet werden. Die Übertragung
-					unserer Website erfolgt verschlüsselt
-					über HTTPS.
-				</p>
-
-				<h4>Kontaktformular und E-Mail</h4>
-				<p>
-					Wenn Sie uns kontaktieren, bearbeiten
-					wir Ihre Angaben zur Beantwortung
-					Ihrer Anfrage und gegebenenfalls zur
-					Vorbereitung oder Durchführung
-					einer Geschäftsbeziehung.
-				</p>
-				<p>
-					Für unser Kontaktformular verwenden wir
-					<a class="link"
-					   href="https://formspree.io/legal/privacy-policy"
-					   target="_blank"
-					   rel="noopener noreferrer">Formspree</a>.
-					Die eingegebenen Daten werden zur
-					Übermittlung und Bearbeitung Ihrer
-					Nachricht an diesen Dienst weitergegeben.
-				</p>
-
-				<h4>Externe Dienste und Inhalte</h4>
-				<p>
-					Auf unserer Website verwenden wir lokal
-					gespeicherte Schriftarten und Symbole.
-					Dadurch ist für deren Darstellung
-					keine Verbindung zu externen
-					Schriftanbietern erforderlich.
-				</p>
-				<p>
-					Eingebundene YouTube-Videos werden erst
-					nach Ihrer aktiven Auswahl geladen.
-					Dabei können Daten an Google
-					übermittelt werden.
-					Weitere Informationen finden Sie in der
-					<a class="link"
-					   href="https://policies.google.com/privacy"
-					   target="_blank"
-					   rel="noopener noreferrer">Datenschutzerklärung von Google</a>.
-				</p>
-				<p>
-					Unsere Website enthält zudem Links
-					zu externen Angeboten, beispielsweise
-					Google Maps oder LinkedIn.
-					Beim Aufruf dieser Links gelten die
-					Datenschutzbestimmungen der
-					jeweiligen Anbieter.
-				</p>
-
-				<h4>Cookies und Tracking</h4>
-				<p>
-					Wir verwenden keine eigenen Analyse-
-					oder Werbetracking-Dienste.
-					Technisch notwendige Cookies oder
-					vergleichbare Technologien können
-					durch die eingesetzten Dienste
-					verwendet werden.
-				</p>
-
-				<h4>Datenbearbeitung im Ausland</h4>
-				<p>
-					Bei der Nutzung unserer Dienstleister
-					können Personendaten auch in den USA
-					bearbeitet werden. Wir beachten dabei
-					die geltenden datenschutzrechtlichen
-					Anforderungen an die Bekanntgabe
-					von Personendaten ins Ausland.
-				</p>
-
-				<h4>Ihre Rechte</h4>
-				<p>
-					Im Rahmen des anwendbaren Datenschutzrechts
-					haben Sie insbesondere das Recht auf
-					Auskunft über Ihre Personendaten sowie
-					gegebenenfalls auf deren Berichtigung
-					oder Löschung.
-					Für entsprechende Anliegen können
-					Sie uns über die oben angegebenen
-					Kontaktdaten erreichen.
-				</p>
-
-				<h4>Datensicherheit</h4>
-				<p>
-					Wir treffen angemessene technische
-					und organisatorische Massnahmen,
-					um Ihre Personendaten vor unbefugtem
-					Zugriff, Verlust und Missbrauch
-					zu schützen.
-				</p>
-
-				<h4>Änderungen</h4>
-				<p>
-					Wir können diese Datenschutzerklärung
-					bei Bedarf anpassen. Es gilt die
-					jeweils auf unserer Website
-					veröffentlichte Fassung.
-				</p>
-			</header>
-		</article>
-	</div>
-</section>
-
-<section id="disclaimer">
-	<div class="wrapper style2">
-		<article class="container">
-			<header>
-				<i class="icon featured fa-solid fa-scale-balanced"></i>
-				<h3>Rechtliche Hinweise</h3>
-				<h4>Markenschutz</h4>
-				<p>
-					ITFLIES®(registriert als Wortmarke) sowie das Firmenlogo sind rechtlich geschützte Kennzeichen der itFlies GmbH.
-					Die Marke ist beim Eidgenössischen Institut für Geistiges Eigentum (IGE) unter der Nummer 784042 eingetragen.
-					Jegliche Verwendung der Bezeichnung ITFLIES® oder itFlies® für kommerzielle Zwecke im Bereich der Softwareentwicklung und IT-Beratung ist ohne ausdrückliche Genehmigung untersagt.
-				</p>
-				<h4>Marken Dritter</h4>
-				<p>
-					SAP und SAP Business One sind Marken oder eingetragene Marken
-					der SAP SE oder ihrer verbundenen Unternehmen in Deutschland
-					und anderen Ländern. Die Nennung dient ausschliesslich der
-					Beschreibung der Kompatibilität und Integration unserer Lösungen
-					und stellt keine Aussage über eine offizielle SAP-Partnerschaft dar.
-				</p>
-				<h4>Urheberrecht &amp; Eigentum</h4>
-				<p>
-					Das Copyright © itFlies GmbH gilt für alle Inhalte dieser Website.
-					Gemäss unseren Allgemeinen Geschäftsbedingungen (AGB) bleiben sämtliche Konzepte, Projektergebnisse, Software-Add-ons und technischen Unterlagen alleiniges Eigentum von itFlies.
-				</p>
-				<h4>Haftungsausschluss</h4>
-				<p>
-					Die Inhalte unserer Website wurden mit grösstmöglicher Sorgfalt erstellt. Gemäss unseren AGB übernehmen wir keine Gewähr für die Richtigkeit oder Vollständigkeit der Informationen.
-					Eine Haftung für indirekte Schäden, Folgeschäden oder entgangenen Gewinn ist im gesetzlich zulässigen Umfang ausgeschlossen.
-				</p>
-				<h4>Anwendbares Recht &amp; Gerichtsstand</h4>
-				<p>
-					Es gilt ausschliesslich schweizerisches Recht. Gerichtsstand für sämtliche Streitigkeiten ist der Sitz der itFlies GmbH in 5465 Mellikon, Schweiz.
-				</p>
-				<h4>
-					<a class="link" href="assets/pdf/itf_agb_de.pdf" target="_blank">Allgemeine Geschäftsbedingungen (AGB) der itFlies GmbH</a>
-				</h4>
-			</header>
-		</article>
-	</div>
-</section>
-<footer id="site-footer" style="
-  position: fixed;
-  bottom: 0;
-  width: 100%;
-  z-index: 9999;
-  pointer-events: none; /* Events nur auf den inneren Leisten */
-">
-	<!-- Dynamische Leiste: wird per JS ein-/ausgeblendet -->
-	<div id="footer-dynamic">
-		<nav class="footer-nav">
-			<a class="footer-link" href="#impressum">Impressum</a>
-			<a class="footer-link" href="#informationssicherheit">Informationssicherheit</a>
-			<a class="footer-link" href="#datenschutz">Datenschutz</a>
-			<a class="footer-link" href="#nachhaltigkeit">Nachhaltigkeit</a>
-			<a class="footer-link" href="#disclaimer">Rechtliche Hinweise</a>
-			<a class="footer-link" href="assets/pdf/itf_agb_de.pdf" target="_blank">AGB</a>
-		</nav>
-	</div>
-	<!-- Schmale Copyright-Leiste ganz unten -->
-	<div id="footer-static">
-		<span id="footer-text"></span>
-	</div>
-</footer>
-<!-- Kontaktformular -->
-<div class="contact-popup-overlay" id="contact-popup" style="display:none;">
-	<div class="contact-popup">
-		<button class="close-btn">×</button>
-		<h3>Kontakt aufnehmen</h3>
-		<p>Wie möchten Sie uns erreichen?</p>
-		<div class="contact-options">
-			<!-- Telefon (per JS zusammengesetzt, nicht crawlbar) -->
-			<a class="contact-link" id="phone-link"></a>
-			<!-- Mail -->
-			<a class="contact-link" href="mailto:info@itflies.ch?subject=Anfrage%20Erstgespräch">
-				✉️ E-Mail schreiben
+	<header class="site-header">
+		<div class="container nav-inner">
+			<a class="brand" href="#top" aria-label="itFlies GmbH Startseite">
+				<img class="brand-icon" src="assets/images/home.png" alt="itFlies GmbH Icon" width="34" height="34"/>
+				<span>itFlies GmbH</span>
 			</a>
-			<!-- Kurzformular -->
-			<form action="https://formspree.io/f/myzaydqp" id="kufo" method="POST">
-				<label for="kufo-msg">Ihre Nachricht:</label>
-				<textarea id="kufo-msg" name="message" placeholder="Ihre Anfrage…" required=""></textarea>
-				<label for="kufo-email">Ihre E-Mail-Adresse:</label>
-				<input id="kufo-email" name="email" placeholder="name@firma.ch" required="" type="email"/>
-				<input name="_subject" type="hidden" value="Kontaktaufnahme über Website itflies.ch"/>
-				<button class="popup-btn-primary" type="submit">
+
+			<button class="nav-toggle" id="hamburger" type="button" aria-label="Navigationsmenü öffnen" aria-expanded="false" aria-controls="menu">
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
+			</button>
+
+			<nav aria-label="Hauptnavigation">
+				<ul class="nav-menu" id="menu">
+					<li><a class="nav-link" href="#services">Leistungen</a></li>
+					<li><a class="nav-link" href="#portal">Portale</a></li>
+					<li><a class="nav-link" href="#demo">Portal-Demo</a></li>
+					<li><a class="nav-link" href="#references">Referenzen</a></li>
+					<li><a class="nav-link" href="#about">Über uns</a></li>
+					<li><a class="nav-link nav-link--cta" href="#contact">Kontakt</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main-content">
+		<!-- Hero -->
+		<section class="hero" aria-labelledby="hero-heading">
+			<div class="container">
+				<div class="hero-top">
+					<div>
+						<span class="hero-kicker">
+							<i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+							Wir bringen Ihre IT zum Fliegen
+						</span>
+						<h1 class="hero-title" id="hero-heading">
+							Businessportale, die Ihre Prozesse vereinfachen.
+						</h1>
+						<p class="hero-subtitle">
+							Wir entwickeln massgeschneiderte Webanwendungen für Schweizer KMU, die Geschäftsprozesse durchgängig digitalisieren, bestehende Systeme verbinden und die Zusammenarbeit mit Mitarbeitenden, Kunden und Lieferanten spürbar erleichtern.
+						</p>
+						<div class="hero-actions">
+							<button class="btn btn--primary" id="btn-anfrage" type="button">
+								<i class="fa-solid fa-comments" aria-hidden="true"></i>
+								Portalprojekt besprechen
+							</button>
+							<a class="btn btn--secondary" href="#references">
+								Referenzen ansehen
+							</a>
+						</div>
+					</div>
+
+					<div class="hero-brand-card">
+						<img class="hero-brand-logo" src="assets/images/logo/logo.png" alt="Logo itFlies GmbH" width="600" height="220"/>
+						<div class="hero-sap-badge">
+							<strong>Massgeschneiderte Businessportale</strong><br/>
+							Für Mitarbeitende, Kunden und Partner – nahtlos in SAP Business One integriert oder als eigenständige Lösung.
+						</div>
+					</div>
+				</div>
+
+				<div class="hero-cards">
+					<article class="hero-card">
+						<h2>Individuelle Businessportale</h2>
+						<span class="hero-card-highlight">Ein Portal. Vielfältige Möglichkeiten.</span>
+						<p>
+							Ob für interne Abläufe oder die Zusammenarbeit mit Kunden und Lieferanten – wir entwickeln Businessportale, die sich exakt an Ihre Geschäftsprozesse anpassen.
+						</p>
+					</article>
+					<article class="hero-card">
+						<h2>Prozesse einfach digitalisieren</h2>
+						<span class="hero-card-highlight">Weniger Aufwand. Mehr Effizienz.</span>
+						<p>
+							Wir vermeiden Medienbrüche, automatisieren wiederkehrende Aufgaben und verbinden bestehende Systeme – mit intuitiven Anwendungen für Desktop, Tablet und Smartphone.
+						</p>
+					</article>
+				</div>
+
+				<div class="trust-bar" aria-label="Zentrale Vorteile">
+					<div class="trust-item">
+						<i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+						<span>Keine Portal-Benutzerlizenzen</span>
+					</div>
+					<div class="trust-item">
+						<i class="fa-solid fa-server" aria-hidden="true"></i>
+						<span>Betrieb auf eigener Infrastruktur</span>
+					</div>
+					<div class="trust-item">
+						<i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+						<span>Wie eine App nutzbar &amp; offlinefähig</span>
+					</div>
+					<div class="trust-item">
+						<i class="fa-solid fa-plug" aria-hidden="true"></i>
+						<span>Direkte SAP B1 &amp; API-Anbindung</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Leistungen -->
+		<section class="section section--alt" id="services" aria-labelledby="services-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Leistungen</span>
+					<h2 class="section-title" id="services-heading">Was wir für Ihr Unternehmen umsetzen</h2>
+					<p class="section-lead">
+						Wir erweitern SAP Business One mit individuellen Businessportalen und machen Ihre Geschäftsprozesse einfacher, effizienter und ortsunabhängig zugänglich.
+					</p>
+				</header>
+
+				<div class="grid grid--3">
+					<article class="card">
+						<div class="card-icon"><i class="fa-solid fa-window-maximize" aria-hidden="true"></i></div>
+						<h3 class="card-title">Individuelle Businessportale</h3>
+						<p class="card-text">
+							Ob für Mitarbeitende, Kunden oder Geschäftspartner – wir entwickeln massgeschneiderte Lösungen, die Informationen und Funktionen gezielt und bedarfsgerecht bereitstellen.
+						</p>
+					</article>
+
+					<article class="card">
+						<div class="card-icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></div>
+						<h3 class="card-title">Digitalisierung von Geschäftsprozessen</h3>
+						<p class="card-text">
+							Vom Angebot über die Auftragsabwicklung, Aktivitäten und Zeiterfassung bis zur Abrechnung: Wir digitalisieren Ihre individuellen Abläufe durchgängig und ohne Medienbrüche.
+						</p>
+					</article>
+
+					<article class="card">
+						<div class="card-icon"><i class="fa-solid fa-link" aria-hidden="true"></i></div>
+						<h3 class="card-title">Integration &amp; Weiterentwicklung</h3>
+						<p class="card-text">
+							Unsere Lösung ist direkt in SAP Business One integriert und lässt sich per REST-API an weitere Systeme anbinden. Wir begleiten Sie von der Analyse über die Umsetzung bis zum laufenden Betrieb.
+						</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Portallösungen -->
+		<section class="section" id="portal" aria-labelledby="portal-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Portallösungen</span>
+					<h2 class="section-title" id="portal-heading">Modulare Plattform für alle Endgeräte</h2>
+					<p class="section-lead">
+						Unsere Businessportale vernetzen Systeme, Anwendungen und Nutzer auf einer zentralen Plattform. Als Progressive Web App (PWA) mit moderner Single-Page-Architecture (SPA) bieten sie ein schnelles, app-ähnliches Nutzungserlebnis direkt im Browser auf Windows, macOS, Linux, Android und iOS – ganz ohne App-Store.
+					</p>
+				</header>
+
+				<div class="portal-block">
+					<h3 class="portal-block-title">Einsatzmöglichkeiten unserer Businessportale</h3>
+					<div class="grid grid--3">
+						<article class="card">
+							<div class="card-icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></div>
+							<h4 class="card-title">Vertrieb &amp; Auftragsabwicklung</h4>
+							<p class="card-text">Angebote kalkulieren und erstellen, Bestellungen erfassen sowie Aufträge und Rechnungen jederzeit einsehen.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+							<h4 class="card-title">Kunden- &amp; Partnermanagement</h4>
+							<p class="card-text">Geschäftspartner verwalten, Aktivitäten dokumentieren und die Zusammenarbeit mit Kunden, Lieferanten und Dienstleistern vereinfachen.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon"><i class="fa-solid fa-industry" aria-hidden="true"></i></div>
+							<h4 class="card-title">Produktion &amp; Lager</h4>
+							<p class="card-text">Produktionsabläufe digital unterstützen, Warenbewegungen erfassen sowie Chargen und Bestände lückenlos verwalten.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+							<h4 class="card-title">Qualitäts- &amp; Zertifikatsmanagement</h4>
+							<p class="card-text">Zertifikate zentral verwalten, Fristen automatisch überwachen und externe Zertifizierungssysteme wie AgriPlace einbinden.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+							<h4 class="card-title">Zeit- &amp; Leistungserfassung</h4>
+							<p class="card-text">Arbeitszeiten und Leistungen mobil erfassen und direkt in nachgelagerte Geschäftsprozesse und Abrechnungen übernehmen.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+							<h4 class="card-title">Aktivitätsmanagement</h4>
+							<p class="card-text">Für die interne und externe Zusammenarbeit – z. B. bei Reklamationen, Beanstandungen, Lieferantenbewertungen, CRM und Projekten – zentral erfassen und direkt mit SAP Business One synchronisieren.</p>
+						</article>
+					</div>
+				</div>
+
+				<div class="portal-block">
+					<h3 class="portal-block-title">Ihre Vorteile mit itFlies</h3>
+					<div class="grid grid--3">
+						<article class="card">
+							<h4 class="card-title">Effiziente Geschäftsprozesse</h4>
+							<p class="card-text">Automatisierte Abläufe und Self-Service-Funktionen reduzieren manuellen Aufwand, vermeiden Medienbrüche und steigern die Produktivität.</p>
+						</article>
+
+						<article class="card">
+							<h4 class="card-title">Nahtlose ERP-Integration</h4>
+							<p class="card-text">Direkte Anbindung an SAP Business One und weitere Umsysteme. Bestehende Daten und Geschäftslogik bleiben führend.</p>
+						</article>
+
+						<article class="card">
+							<h4 class="card-title">Flexible Berechtigungsverwaltung</h4>
+							<p class="card-text">Feingranulare Zugriffsrechte stellen sicher, dass Mitarbeitende, Kunden und Partner ausschliesslich die für sie bestimmten Daten und Funktionen sehen.</p>
+						</article>
+
+						<article class="card">
+							<h4 class="card-title">Offline-Funktionen nach Bedarf</h4>
+							<p class="card-text">Für geeignete Einsatzszenarien – etwa im Aussendienst oder in der Produktion – stehen ausgewählte Funktionen auch offline bereit.</p>
+						</article>
+
+						<article class="card">
+							<h4 class="card-title">Mehrsprachige Oberflächen</h4>
+							<p class="card-text">Kundenspezifische Übersetzungen out-of-the-box. Bereits unterstützte Sprachen (jederzeit erweiterbar):</p>
+							<div class="language-badges">
+								<span class="lang-badge"><span>DE</span> Deutsch</span>
+								<span class="lang-badge"><span>FR</span> Français</span>
+								<span class="lang-badge"><span>EN</span> English</span>
+								<span class="lang-badge"><span>IT</span> Italiano</span>
+								<span class="lang-badge"><span>ES</span> Español</span>
+								<span class="lang-badge"><span>PL</span> Polski</span>
+							</div>
+						</article>
+
+						<article class="card">
+							<h4 class="card-title">Transparente Kosten &amp; volle Kontrolle</h4>
+							<p class="card-text">Keine nutzerbasierten Portal-Lizenzgebühren von itFlies, Betrieb auf Ihrer eigenen Infrastruktur und ein eigenes, modulares Framework für schnelle Erweiterungen.</p>
+						</article>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Praxisbeispiel / Demo -->
+		<section class="section section--alt" id="demo" aria-labelledby="demo-heading">
+			<div class="container">
+				<div class="demo-grid">
+					<div>
+						<span class="section-kicker">Praxisbeispiel</span>
+						<h2 class="section-title" id="demo-heading">Businessportal in der Praxis: CAD-Angebots-Kalkulator</h2>
+						<p>
+							Für die <strong>KALT AG</strong> haben wir einen massgeschneiderten CAD-Angebots-Kalkulator entwickelt, der die Angebotserstellung durch automatisierte Berechnungen und die direkte Integration in SAP Business One erheblich beschleunigt.
+						</p>
+						<p>
+							Die Umsetzung erfolgte in enger Zusammenarbeit mit unseren Partnern <strong>DATA UNIT AG</strong> und <strong>Cadwork Holz AG</strong>.
+						</p>
+						<p class="demo-note">
+							Hinweis: Das Demovideo wurde von der DATA UNIT AG (ehemals Itegrity AG) erstellt und steht uns freundlicherweise zur Verfügung. Aus Datenschutzgründen wird YouTube erst nach Ihrem Klick geladen.
+						</p>
+					</div>
+
+					<div>
+						<div class="youtube-placeholder" id="yt-placeholder" role="button" tabindex="0" aria-label="Demovideo CAD-Angebots-Kalkulator der KALT AG abspielen">
+							<img class="youtube-thumbnail" src="assets/images/youtube/video-thumbnail-cad-angebots-kalkulator.jpg" alt="Videovorschau: CAD-Angebots-Kalkulator der KALT AG" loading="lazy" width="1280" height="720"/>
+							<button class="play-button" type="button" aria-label="Video laden und abspielen">
+								<i class="fa-solid fa-play" aria-hidden="true"></i>
+							</button>
+							<div class="youtube-privacy-hint">
+								Mit Klick auf Play wird das Video von YouTube (youtube-nocookie.com) geladen.
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Technologien -->
+		<section class="section" id="technologies" aria-labelledby="tech-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Technologie-Stack</span>
+					<h2 class="section-title" id="tech-heading">Bewährte Standards für maximale Langlebigkeit</h2>
+					<p class="section-lead">
+						Bewährte Webtechnologien, Microsoft .NET und die direkte Anbindung an SAP Business One bilden das Fundament unserer Businessportale. Dank unserem selbst entwickelten Framework und modernen, KI-gestützten Entwicklungswerkzeugen realisieren wir individuelle Erweiterungen schnell, konsistent und zukunftssicher.
+					</p>
+				</header>
+
+				<div class="grid grid--2">
+					<article class="card">
+						<div class="card-icon"><i class="fa-solid fa-desktop" aria-hidden="true"></i></div>
+						<h3 class="card-title">Frontend &amp; Web-App</h3>
+						<p class="card-text">
+							Schnelle, flüssige Oberflächen direkt im Browser – auf Wunsch wie eine klassische App auf Windows, Apple (macOS/iOS), Linux und Android installierbar, ganz ohne App-Store.
+						</p>
+						<ul class="tech-list">
+							<li><a class="tech-pill" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">HTML5</a></li>
+							<li><a class="tech-pill" href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">CSS3</a></li>
+							<li><a class="tech-pill" href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer">TypeScript</a></li>
+							<li><a class="tech-pill" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">JavaScript</a></li>
+							<li><a class="tech-pill" href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps" target="_blank" rel="noopener noreferrer">PWA (als App installierbar)</a></li>
+							<li><a class="tech-pill" href="https://developer.mozilla.org/en-US/docs/Glossary/SPA" target="_blank" rel="noopener noreferrer">SPA (ohne Neuladen)</a></li>
+						</ul>
+					</article>
+
+					<article class="card">
+						<div class="card-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
+						<h3 class="card-title">Backend, Datenbank &amp; Integration</h3>
+						<p class="card-text">
+							Robuste Server-Architektur im Microsoft-Ökosystem mit sauberer REST-API-Anbindung an SAP Business One – auf Wunsch hinter einem Reverse-Proxy (z. B. Nginx) für den gesicherten externen Zugriff.
+						</p>
+						<ul class="tech-list">
+							<li><a class="tech-pill" href="https://dotnet.microsoft.com/" target="_blank" rel="noopener noreferrer">.NET</a></li>
+							<li><a class="tech-pill" href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer">C#</a></li>
+							<li><a class="tech-pill" href="https://www.microsoft.com/en-us/sql-server/" target="_blank" rel="noopener noreferrer">Microsoft SQL Server</a></li>
+							<li><a class="tech-pill" href="https://www.iis.net/" target="_blank" rel="noopener noreferrer">Microsoft IIS</a></li>
+							<li><a class="tech-pill" href="https://nginx.org/" target="_blank" rel="noopener noreferrer">Reverse-Proxy (Nginx)</a></li>
+							<li><a class="tech-pill" href="https://restfulapi.net/" target="_blank" rel="noopener noreferrer">REST-API</a></li>
+						</ul>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Referenzen -->
+		<section class="section section--alt" id="references" aria-labelledby="references-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Referenzen</span>
+					<h2 class="section-title" id="references-heading">Erfolgreiche Projekte bei Schweizer &amp; DACH-KMU</h2>
+					<p class="section-lead">
+						Ein Auszug aus unseren realisierten Projekten: SAP-Business-One-Portale, ERP-Integrationen, Konfiguratoren und individuelle Business-Anwendungen.
+					</p>
+				</header>
+
+				<div class="filter-bar" role="group" aria-label="Referenzen filtern">
+					<button class="filter-btn is-active" type="button" data-filter="all">Alle Projekte</button>
+					<button class="filter-btn" type="button" data-filter="portal">Businessportale</button>
+					<button class="filter-btn" type="button" data-filter="addon">SAP B1 Add-ons</button>
+				</div>
+
+				<div class="grid grid--3" id="references-grid">
+					<!-- Bardini -->
+					<article class="ref-card" id="bar" data-category="portal addon">
+						<div class="ref-logo-wrap">
+							<a href="https://www.bardiniverde.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_bardini.png" alt="Logo Bardini &amp; Verde" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Bardini &amp; Verde</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>Aktivitätenmanagement mit externen Partnern</li>
+								<li>Zertifikatsmanagement &amp; automatische Erneuerung</li>
+								<li>AgriPlace-Integration &amp; Dokumentenzugriff</li>
+								<li>Kampagnenmanagement &amp; direkte SAP B1 Integration</li>
+							</ul>
+						</div>
+						<div class="ref-group">
+							<span class="ref-badge">SAP Business One Add-ons</span>
+							<ul class="ref-list">
+								<li>Containerdisposition</li>
+								<li>Projektübersicht</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Kalt AG -->
+					<article class="ref-card" id="klt" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.kaltag.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_kalt.png" alt="Logo Kalt AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Kalt AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>Angebote, Aufträge und Rechnungen</li>
+								<li>CAD-Angebots- &amp; Zuschnitt-Kalkulator</li>
+								<li>SAP B1 &amp; K-pik Integration</li>
+							</ul>
+						</div>
+						<div class="ref-group">
+							<span class="ref-badge">Zeiterfassungsportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>Leistungserfassung mit SAP B1 Integration</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- DiaHem -->
+					<article class="ref-card" id="dia" data-category="portal addon">
+						<div class="ref-logo-wrap">
+							<a href="https://www.diahem.com/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_diahem.png" alt="Logo DiaHem AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">DiaHem AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>Intralogistik-System</li>
+								<li>SAP B1 Integration</li>
+							</ul>
+						</div>
+						<div class="ref-group">
+							<span class="ref-badge">SAP Business One Add-ons</span>
+							<ul class="ref-list">
+								<li>Chargenverwaltung &amp; Lotmanager</li>
+								<li>Ankündigungsmanager &amp; Materialbedarfsplanung</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- HPW -->
+					<article class="ref-card" id="hpw" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.hpwag.com/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_hpw.png" alt="Logo HPW AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">HPW AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>CRM, Kundenbetreuung &amp; Leadverwaltung</li>
+								<li>Reklamations- &amp; Projektmanagement</li>
+								<li>Zusammenarbeit mit externen Partnern</li>
+								<li>Direkte Integration in SAP Business One</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Hedin -->
+					<article class="ref-card" id="hed" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.hedinautomotive.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_hedin.png" alt="Logo Hedin Automotive Schweiz AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Hedin Automotive Schweiz AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportale</span>
+							<ul class="ref-list">
+								<li>PRS-Portal: Provisionssystem</li>
+								<li>RPT-Portal: Retail Planning Tool</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- BoFru -->
+					<article class="ref-card" id="bof" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.bofruag.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_bofru.png" alt="Logo BoFru AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">BoFru AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Produktionsportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>Sortierung von Obst</li>
+								<li>Chargenbasierte Bestandsführung</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Jungheinrich -->
+					<article class="ref-card" id="jun" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.jungheinrich.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_jungheinrich.png" alt="Logo Jungheinrich AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Jungheinrich AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportal</span>
+							<ul class="ref-list">
+								<li>Online-Produktekonfigurator</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Emmenegger -->
+					<article class="ref-card" id="feg" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.emmeneggerag.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_emmenegger.png" alt="Logo Felix Emmenegger AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Felix Emmenegger AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportal</span>
+							<ul class="ref-list">
+								<li>Provisionssystem</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Mühldorfer -->
+					<article class="ref-card" id="mue" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.muehldorfer.com/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_muehldorfer.png" alt="Logo Mühldorfer GmbH &amp; Co. KG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Mühldorfer GmbH &amp; Co. KG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Businessportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>Bettwaren-Konfigurator</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Otto Rohrunterhalt -->
+					<article class="ref-card" id="oru" data-category="portal">
+						<div class="ref-logo-wrap">
+							<a href="https://www.otto-rohrunterhalt.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_otto_rohrunterhalt.png" alt="Logo Otto Rohrunterhalt GmbH" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Otto Rohrunterhalt GmbH</h3>
+						<div class="ref-group">
+							<span class="ref-badge">Serviceportal (SAP Business One)</span>
+							<ul class="ref-list">
+								<li>Digitale Serviceanfragen</li>
+								<li>SAP B1 Integration</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Ruedersäge -->
+					<article class="ref-card" id="rue" data-category="addon">
+						<div class="ref-logo-wrap">
+							<a href="https://www.ruedersaege.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/references/logo_ruedersaege.png" alt="Logo Ruedersäge AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="ref-title">Ruedersäge AG</h3>
+						<div class="ref-group">
+							<span class="ref-badge">SAP Business One Add-ons</span>
+							<ul class="ref-list">
+								<li>Rundholz-Import</li>
+								<li>Anbindung Telefonanlage</li>
+							</ul>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Partner -->
+		<section class="section" id="partner" aria-labelledby="partner-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Netzwerk</span>
+					<h2 class="section-title" id="partner-heading">Starke Partnerschaften für Ihr ERP-Projekt</h2>
+					<p class="section-lead">
+						Für ganzheitliche SAP-Business-One-Projekte kooperieren wir eng mit spezialisierten Schweizer Partnerunternehmen.
+					</p>
+				</header>
+
+				<div class="grid grid--2">
+					<article class="card">
+						<div class="partner-logo-wrap">
+							<a href="https://www.dataunit.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/partner/logo_data_unit.png" alt="Logo DATA UNIT AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="card-title">DATA UNIT AG</h3>
+						<p class="card-text">
+							Die DATA UNIT AG ist das Schweizer Competence Center für leistungsstarke KMU-Lösungen von SAP.
+						</p>
+					</article>
+
+					<article class="card">
+						<div class="partner-logo-wrap">
+							<a href="https://www.b1-consulting.ch/" target="_blank" rel="noopener noreferrer">
+								<img src="assets/images/partner/logo_mtf.png" alt="Logo MTF B1 Consulting AG" loading="lazy"/>
+							</a>
+						</div>
+						<h3 class="card-title">MTF B1 Consulting AG</h3>
+						<p class="card-text">
+							Die MTF B1 Consulting AG ist spezialisierter Partner für Beratung, Implementierung und Betreuung von SAP Business One-Lösungen.
+						</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Über uns -->
+		<section class="section section--alt" id="about" aria-labelledby="about-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Über uns</span>
+					<h2 class="section-title" id="about-heading">Persönlich, direkt und lösungsorientiert</h2>
+					<p class="section-lead">
+						Die itFlies GmbH entwickelt und betreut individuelle Webportale mit Schwerpunkt SAP Business One. Wir verbinden tiefes technisches Know-how mit einem praxisnahen Verständnis für KMU-Geschäftsprozesse.
+					</p>
+				</header>
+
+				<div class="grid grid--2">
+					<article class="card team-card">
+						<img class="team-photo" src="assets/images/about/knp.png" alt="Porträt Philipp Knecht, Inhaber und Lead Developer" loading="lazy" width="140" height="140"/>
+						<div>
+							<h3 class="card-title">Philipp Knecht</h3>
+							<span class="team-role">Inhaber &amp; Lead Developer</span>
+							<p class="card-text">
+								Als Gründer der itFlies GmbH bringt Philipp Knecht tiefgehende Expertise rund um SAP Business One und massgeschneiderte Software-Architekturen mit. Zuvor war er bei coresystems Teil des Kernteams, wirkte massgeblich an der Entwicklung von coresuite mit und prägte unter anderem den coresuite designer entscheidend.
+							</p>
+						</div>
+					</article>
+
+					<article class="card team-card">
+						<img class="team-photo" src="assets/images/about/kom.png" alt="Porträt Marco Koster, Projektleiter und Business Analyst" loading="lazy" width="140" height="140"/>
+						<div>
+							<h3 class="card-title">Marco Koster</h3>
+							<span class="team-qualification">Dipl. Wirtschaftsinformatiker HF</span>
+							<span class="team-role">Projektleiter &amp; Business Analyst</span>
+							<p class="card-text">
+								Marco Koster begleitet Projekte von der Anforderungsanalyse bis zum Go-live. Seine Stärke liegt darin, komplexe geschäftliche Abläufe präzise zu strukturieren und zielgerichtet in praxistaugliche Portallösungen zu übersetzen.
+							</p>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- FAQ -->
+		<section class="section" id="faq" aria-labelledby="faq-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Häufige Fragen</span>
+					<h2 class="section-title" id="faq-heading">Antworten rund um unsere Businessportale</h2>
+				</header>
+
+				<div class="faq-list">
+					<details class="faq-item">
+						<summary>Fallen für unsere Mitarbeitenden, Kunden oder Partner laufende Portal-Benutzerlizenzen an?</summary>
+						<div class="faq-answer">
+							Für unsere Portallösungen fallen seitens itFlies keine nutzerbasierten Lizenzgebühren pro Anwender an. Sie profitieren von transparenten, planbaren Entwicklungs- und Wartungskosten. Allfällig erforderliche SAP-Business-One-Lizenzen hängen vom konkreten Einsatzszenario ab und sind durch Sie bzw. Ihren SAP-Partner zu prüfen.
+						</div>
+					</details>
+
+					<details class="faq-item">
+						<summary>Können die Businessportale direkt in SAP Business One integriert werden?</summary>
+						<div class="faq-answer">
+							Ja. Unser modulares Framework ist auf die direkte Anbindung an SAP Business One ausgelegt und lässt sich per REST-API auch mit weiteren ERP-, CAD- oder Umsystemen verbinden.
+						</div>
+					</details>
+
+					<details class="faq-item">
+						<summary>Wo werden die Portale gehostet und betrieben?</summary>
+						<div class="faq-answer">
+							Unsere Webportale können flexibel auf Ihrer eigenen Serverinfrastruktur (On-Premises oder eigene Cloud) betrieben werden – für maximale Datenhoheit im internen und externen Einsatz.
+						</div>
+					</details>
+
+					<details class="faq-item">
+						<summary>Funktionieren die Portale auch auf Smartphones, Tablets und offline?</summary>
+						<div class="faq-answer">
+							Ja. Alle Portale werden als moderne Progressive Web Apps (PWA) entwickelt, laufen plattformunabhängig im Browser und unterstützen bei Bedarf ausgewählte Offline-Funktionen.
+						</div>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- Kontakt -->
+		<section class="section section--dark" id="contact" aria-labelledby="contact-heading">
+			<div class="container">
+				<header class="section-header">
+					<span class="section-kicker">Kontakt</span>
+					<h2 class="section-title" id="contact-heading">Lassen Sie uns über Ihr Portalprojekt sprechen</h2>
+					<p class="section-lead">
+						Fragen oder konkretes Vorhaben? Wir melden uns in der Regel innerhalb eines Arbeitstags bei Ihnen.
+					</p>
+				</header>
+
+				<div class="contact-grid">
+					<div class="contact-info-card">
+						<ul class="contact-info-list">
+							<li>
+								<i class="fa-solid fa-envelope" aria-hidden="true"></i>
+								<div>
+									<span class="contact-label">E-Mail</span>
+									<span class="email-link">info@itflies.ch</span>
+								</div>
+							</li>
+							<li>
+								<i class="fa-solid fa-phone" aria-hidden="true"></i>
+								<div>
+									<span class="contact-label">Telefon</span>
+									<span class="phone-link">+41 (0)56 525 88 12</span>
+								</div>
+							</li>
+							<li>
+								<i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+								<div>
+									<span class="contact-label">Büro &amp; Besucheradresse</span>
+									<span>Dorfstrasse 26, 5465 Mellikon, Schweiz</span><br/>
+									<small style="color:#cbd2dc;">Anfahrt via Dorfstrasse 66 (ca. 2 Gehminuten vom Bahnhof Mellikon)</small>
+								</div>
+							</li>
+						</ul>
+
+						<a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=Dorfstrasse+66,+5465+Mellikon,+Schweiz" target="_blank" rel="noopener noreferrer">
+							<img src="assets/images/map/map-itflies.png" alt="Anfahrtsplan itFlies GmbH in 5465 Mellikon" loading="lazy" width="640" height="360"/>
+							<span class="map-card-caption">
+								<span>Anfahrtsplan in Google Maps öffnen</span>
+								<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+							</span>
+						</a>
+					</div>
+
+					<div class="contact-form-card">
+						<h3>Unverbindliche Anfrage senden</h3>
+						<p>Schildern Sie uns kurz Ihr Anliegen – wir melden uns zeitnah persönlich bei Ihnen.</p>
+
+						<form class="js-contact-form" action="https://formspree.io/f/myzaydqp" method="POST">
+							<div class="form-field">
+								<label for="contact-email">Ihre E-Mail-Adresse</label>
+								<input id="contact-email" name="email" type="email" placeholder="name@firma.ch" required=""/>
+							</div>
+							<div class="form-field">
+								<label for="contact-msg">Ihre Nachricht</label>
+								<textarea id="contact-msg" name="message" placeholder="Worum geht es bei Ihrem Projekt oder Ihrer Anfrage?" required=""></textarea>
+							</div>
+							<input type="hidden" name="_subject" value="Kontaktaufnahme über Website itflies.ch"/>
+							<button class="btn btn--primary" type="submit" style="width:100%;">
+								Nachricht senden
+							</button>
+							<div class="form-status" role="status" aria-live="polite"></div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Rechtliches & Dokumente -->
+		<section class="legal-strip" id="legal" aria-label="Rechtliches, Compliance und AGB">
+			<div class="container legal-strip-inner">
+				<p class="legal-strip-title">Vertrauen, Compliance &amp; Dokumente</p>
+				<nav class="legal-strip-links" aria-label="Rechtliche Informationen">
+					<a class="legal-pill" href="impressum.html"><i class="fa-solid fa-file-alt" aria-hidden="true"></i> Impressum</a>
+					<a class="legal-pill" href="informationssicherheit.html"><i class="fa-solid fa-lock" aria-hidden="true"></i> Informationssicherheit</a>
+					<a class="legal-pill" href="datenschutz.html"><i class="fa-solid fa-file-shield" aria-hidden="true"></i> Datenschutz</a>
+					<a class="legal-pill" href="nachhaltigkeit.html"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Nachhaltigkeit</a>
+					<a class="legal-pill" href="rechtliches.html"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> Rechtliche Hinweise</a>
+					<a class="legal-pill" href="assets/pdf/itf_agb_de.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> AGB (PDF)</a>
+				</nav>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<div class="footer-grid">
+				<div>
+					<p class="footer-heading">itFlies GmbH</p>
+					<p style="margin:0 0 0.75rem; font-size:0.92rem; color:#9aa3b2;">
+						Massgeschneiderte Businessportale &amp; Prozesslösungen mit Schwerpunkt SAP Business One.
+					</p>
+					<p style="margin:0; font-size:0.9rem;">
+						Dorfstrasse 26, 5465 Mellikon, Schweiz<br/>
+						UID: CHE-203.974.891
+					</p>
+				</div>
+
+				<div>
+					<p class="footer-heading">Navigation</p>
+					<ul class="footer-links">
+						<li><a href="#services">Leistungen</a></li>
+						<li><a href="#portal">Portallösungen</a></li>
+						<li><a href="#demo">Portal-Demo</a></li>
+						<li><a href="#references">Referenzen</a></li>
+						<li><a href="#about">Über uns</a></li>
+					</ul>
+				</div>
+
+				<div>
+					<p class="footer-heading">Rechtliches &amp; Vertrauen</p>
+					<ul class="footer-links">
+						<li><a href="impressum.html">Impressum</a></li>
+						<li><a href="informationssicherheit.html">Informationssicherheit</a></li>
+						<li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+						<li><a href="nachhaltigkeit.html">Nachhaltigkeit</a></li>
+						<li><a href="rechtliches.html">Rechtliche Hinweise</a></li>
+						<li><a href="assets/pdf/itf_agb_de.pdf" target="_blank" rel="noopener noreferrer">AGB (PDF)</a></li>
+					</ul>
+				</div>
+
+				<div>
+					<p class="footer-heading">Direktkontakt</p>
+					<ul class="footer-links">
+						<li><span class="email-link">info@itflies.ch</span></li>
+						<li><span class="phone-link">+41 (0)56 525 88 12</span></li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="footer-bottom">
+				<span id="footer-text">© 2026 itFlies GmbH. Alle Rechte vorbehalten.</span>
+				<span>ITFLIES® – Eingetragene Marke (IGE Nr. 784042)</span>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Kontakt-Modal (für Hero CTA) -->
+	<div class="contact-popup-overlay" id="contact-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+		<div class="contact-popup">
+			<button class="close-btn" type="button" aria-label="Dialog schliessen">&times;</button>
+			<h3 id="popup-title">Kontakt aufnehmen</h3>
+			<p>Wie möchten Sie uns erreichen?</p>
+			<div class="contact-options">
+				<a class="contact-link" id="phone-link" href="#">
+					<i class="fa-solid fa-phone" aria-hidden="true"></i>
+					<span>Telefon wird geladen…</span>
+				</a>
+				<a class="contact-link" href="mailto:info@itflies.ch?subject=Anfrage%20Erstgespr%C3%A4ch">
+					<i class="fa-solid fa-envelope" aria-hidden="true"></i>
+					<span>E-Mail schreiben (info@itflies.ch)</span>
+				</a>
+			</div>
+			<form class="js-contact-form" id="kufo" action="https://formspree.io/f/myzaydqp" method="POST">
+				<div class="form-field">
+					<label for="kufo-email">Ihre E-Mail-Adresse</label>
+					<input id="kufo-email" name="email" type="email" placeholder="name@firma.ch" required=""/>
+				</div>
+				<div class="form-field">
+					<label for="kufo-msg">Ihre Nachricht</label>
+					<textarea id="kufo-msg" name="message" placeholder="Ihre Anfrage…" required=""></textarea>
+				</div>
+				<input type="hidden" name="_subject" value="Kontaktaufnahme über Website itflies.ch"/>
+				<button class="btn btn--primary" type="submit" style="width:100%;">
 					Nachricht senden
 				</button>
+				<div class="form-status" id="kufo-status" role="status" aria-live="polite"></div>
 			</form>
-			<div class="kufo-status" id="kufo-status" style="display:none;"></div>
 		</div>
 	</div>
-</div>
-<!-- Navigation + Header-Logik -->
-<script defer="" src="assets/js/navigation.menu.js"></script>
-<!-- (optional) Sonstiges JS, z.B. E-Mail-Auflösung -->
-<script defer="" src="assets/js/main.js"></script>
-<!-- Kontakt-Popup -->
-<script defer="" src="assets/js/contact-popup-kom.js"></script>
-<script src="assets/js/footer.js"></script>
+
+	<script defer src="assets/js/navigation.menu.js"></script>
+	<script defer src="assets/js/main.js"></script>
+	<script defer src="assets/js/contact-popup-kom.js"></script>
+	<script defer src="assets/js/footer.js"></script>
 </body>
 </html>

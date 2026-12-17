@@ -1,91 +1,97 @@
-// contact-popup-kom.js
-
 function openContactPopup() {
-    const popup = document.getElementById('contact-popup');
-    if (!popup) return;
+  const popup = document.getElementById("contact-popup");
+  if (!popup) return;
 
-    popup.style.display = 'flex';
+  popup.classList.add("is-open");
 
-    // Telefonnummer sicher zusammensetzen (nicht direkt im HTML)
-    const p1 = "+41 ";
-    const p2 = "(0)56 ";
-    const p3 = "525 ";
-    const p4 = "88 ";
-    const p5 = "12";
-
-    const number = p1 + p2 + p3 + p4 + p5;
-
-    const phoneLink = document.getElementById('phone-link');
-    if (phoneLink) {
-        phoneLink.textContent = "📞 Telefon: " + number;
-        phoneLink.href = "tel:" + number.replace(/[^+\d]/g, "");
+  const phoneNumber = "+41 (0)56 525 88 12";
+  const phoneLink = document.getElementById("phone-link");
+  if (phoneLink) {
+    const span = phoneLink.querySelector("span");
+    if (span) {
+      span.textContent = "Telefon: " + phoneNumber;
+    } else {
+      phoneLink.textContent = "Telefon: " + phoneNumber;
     }
+    phoneLink.href = "tel:" + phoneNumber.replace(/[^+\d]/g, "");
+  }
+
+  const closeBtn = popup.querySelector(".close-btn");
+  if (closeBtn) closeBtn.focus();
 }
 
 function closeContactPopup() {
-    const popup = document.getElementById('contact-popup');
-    if (!popup) return;
-
-    popup.style.display = 'none';
+  const popup = document.getElementById("contact-popup");
+  if (!popup) return;
+  popup.classList.remove("is-open");
 }
 
-// Versand
-function submitKurzanfrage(e) {
-    e.preventDefault(); // verhindert den Seitenwechsel zu formspree.io
+function handleFormSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const status = form.querySelector(".form-status");
+  const submitBtn = form.querySelector('button[type="submit"]');
 
-    const form = e.target;
-    const status = document.getElementById('kufo-status');
-    if (status) {
-        status.style.display = 'block';
-        status.textContent = "Ihre Nachricht wird gesendet…";
-    }
+  if (status) {
+    status.classList.add("is-visible");
+    status.textContent = "Ihre Nachricht wird gesendet…";
+  }
+  if (submitBtn) submitBtn.disabled = true;
 
-    const formData = new FormData(form);
-
-    fetch("https://formspree.io/f/myzaydqp", {
-        method: "POST",
-        headers: { "Accept": "application/json" },
-        body: formData
-    })
-    .then(response => {
-        if (response.ok) {
-            if (status) {
-                status.textContent = "Vielen Dank! Die Nachricht wurde gesendet.";
-            }
-            form.reset();
-        } else {
-            if (status) {
-                status.textContent = "Es gab ein Problem beim Senden. Bitte später erneut versuchen.";
-            }
-        }
-    })
-    .catch(error => {
-        console.error(error);
+  fetch(form.action, {
+    method: "POST",
+    headers: { Accept: "application/json" },
+    body: new FormData(form),
+  })
+    .then((response) => {
+      if (response.ok) {
         if (status) {
-            status.textContent = "Fehler beim Senden. Bitte später erneut versuchen.";
+          status.textContent = "Vielen Dank! Ihre Nachricht wurde erfolgreich gesendet.";
         }
+        form.reset();
+      } else {
+        if (status) {
+          status.textContent = "Es gab ein Problem beim Senden. Bitte versuchen Sie es später erneut oder schreiben Sie uns per E-Mail.";
+        }
+      }
+    })
+    .catch(() => {
+      if (status) {
+        status.textContent = "Verbindungsfehler beim Senden. Bitte versuchen Sie es später erneut.";
+      }
+    })
+    .finally(() => {
+      if (submitBtn) submitBtn.disabled = false;
     });
 }
 
+document.addEventListener("DOMContentLoaded", () => {
+  const heroTrigger = document.getElementById("btn-anfrage");
+  if (heroTrigger) {
+    heroTrigger.addEventListener("click", openContactPopup);
+  }
 
-// Events NACH dem Parsen des DOMs binden
-document.addEventListener('DOMContentLoaded', () => {
-    // Alle Hero-Buttons, die das Popup öffnen sollen
-    const heroButtons = document.querySelectorAll('.hero-buttons-container .btn.btn-secondary');
-    heroButtons.forEach(btn => {
-        btn.addEventListener('click', openContactPopup);
+  const popup = document.getElementById("contact-popup");
+  if (popup) {
+    const closeBtn = popup.querySelector(".close-btn");
+    if (closeBtn) {
+      closeBtn.addEventListener("click", closeContactPopup);
+    }
+
+    popup.addEventListener("click", (e) => {
+      if (e.target === popup) {
+        closeContactPopup();
+      }
     });
 
-    // Schliessen-Button
-    const closeBtn = document.querySelector('#contact-popup .close-btn');
-    if (closeBtn) {
-        closeBtn.addEventListener('click', closeContactPopup);
-    }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && popup.classList.contains("is-open")) {
+        closeContactPopup();
+      }
+    });
+  }
 
-    // Formular-Submit: nur Status anzeigen, Browser darf normal absenden
-    const form = document.getElementById('kufo');
-    if (form) {
-        form.addEventListener('submit', submitKurzanfrage);
-    }
+  document.querySelectorAll(".js-contact-form").forEach((form) => {
+    form.addEventListener("submit", handleFormSubmit);
+  });
 });
-
