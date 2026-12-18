@@ -1,0 +1,1469 @@
+/*!
+ * itFlies GmbH Website by @itflies.ch - https://itflies.ch
+ * Copyright 2025 itFlies GmbH
+ */
+
+/* Reset */
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+aside,
+details,
+
+/*ANALYSIS - Redlines for Analysis */
+/* * {
+  outline: 1px solid red;
+} */
+
+
+/*ANALYSIS - Example knp 16.05.2025 */
+/*
+*,
+*::before,
+*::after {
+  outline: 1px dotted rgba(0,0,255,0.5) !important;
+}
+*/
+
+/*DEFINITION*/
+body {
+  /* background-color: rgb(16, 185, 53) !important; */
+  font-family: "Open Sans", sans-serif;
+  margin: 0;
+  line-height: 1.5em;
+  /* color: #535353; */
+  color: #303030;
+  /* background-color: #ffffff; */
+}
+
+main {
+  background-color: #ffffff;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #303030;
+  position: absolute;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10000;
+  text-align: center;
+}
+
+.navbar a {
+  padding: 0.2em 0.2em 0.2em 0.2em;
+  margin: 0.2em 0.2em 0.2em 0.2em;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.navbar .container {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly; /* Zentriert die Navigationselemente horizontal */
+  align-items: center; /* Optional: Zentriert Elemente vertikal, falls nötig */
+  width: 100%;
+  font-size: 1em;
+}
+
+.navbar .container li a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 1em;
+  display: block;
+}
+
+.navbar .container li a:hover {
+  background-color: #b4201f;
+}
+
+main {
+  padding-top: 1em; /* Platz für das fixe Menü schaffen */
+}
+
+.head-logo {
+  display: block;
+  margin: 0 auto;
+  max-width: 18rem;
+  max-height: 18rem;
+}
+
+header {
+  text-align: center;
+  max-width: 100rem;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0em; /* Fügt einen Abstand von der linken Seite hinzu */
+  list-style-position: inside;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: solid 1px transparent;
+  box-sizing: border-box;
+}
+
+.row > * {
+  float: center;
+  box-sizing: border-box;
+}
+
+/* Kacheln */
+.tile {
+  width: 25em;
+  /* clear: none; */
+  margin: 1rem;
+}
+
+/* Kacheln */
+.tile-middle {
+  width: 20em;
+  /* clear: none; */
+  margin: 1rem;
+}
+
+.tile-big {
+  width: 75em;
+  /* clear: none; */
+  margin: 1rem;
+}
+a:hover {
+  color: #a7caff;
+}
+
+a img {
+  border: 0;
+}
+
+blockquote {
+  font-style: italic;
+}
+
+h1 {
+  font-size: 2.3rem;
+  color: #303030;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  white-space: normal; /* Erlaubt Umbrüche */
+  word-wrap: break-word; /* Falls nötig, an Wörtern umbrechen */
+  text-align: center; /* Optional für bessere Optik */
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: #303030;
+  font-weight: bold;
+  margin: 0 0 0.75em 0;
+  & a {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+h3 {
+  font-size: 1.6rem;
+  color: #303030;
+  font-weight: bold;
+  margin: 0 0 0.75em 0;
+  & a {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+.contact-h3 {
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+h4 {
+  font-size: 1.3rem;
+  line-height: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #303030;
+  font-weight: 600;
+  margin: 0 0 0 0;
+  & a {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+
+h5 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  font-weight: bold;
+  text-shadow: none;
+  & a {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+h6 {
+  font-size: 1.2rem;
+  color: #303030;
+  font-weight: 600;
+  margin: 0 0 0 0;
+  & a {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  color: #303030;
+}
+
+.hero-integration-title {
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.hero-integration-text {
+    font-size: 1.2em;
+    font-weight: 400;
+    color: #666;
+}
+
+.custom-p {
+  font-size: 1.3rem;
+  color: #303030;
+  line-height: 1.6rem;
+  font-weight: 500; /* Oder 600 für etwas mehr Gewicht */
+}
+
+.contact-p {
+  /* margin-bottom: 30.2rem; */
+  font-size: 1.3rem;
+  line-height: 2rem;
+  color: #ffffff;
+  text-shadow: none;
+}
+
+.contact-a {
+  /* margin-bottom: 30.2rem; */
+  font-size: 1.1rem;
+  line-height: 2rem;
+  color: #ffffff;
+  text-shadow: none;
+}
+
+.titel-pi {
+  font-size: 3.5rem !important;
+  line-height: 4.1rem;
+  font-weight: 500;
+  display: block;
+}
+
+.titel-p {
+  font-size: 4.5rem !important;
+  line-height: 4.1rem;
+  font-weight: 900;
+  display: block;
+}
+
+.link-intro {
+  color: #b4201f;
+  text-decoration: none;
+}
+
+.link-intro:hover {
+  color: #b4201f;
+  text-decoration: underline;
+}
+
+.link {
+  color: #ea8a95;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #b4201f;
+  text-decoration: underline;
+}
+
+/* Behalte die Liste zentriert im Container */
+.solutions {
+  list-style: none;
+  padding: 0 0 0 0;
+  text-align: left; /* Der Inhalt der Liste wird linksbündig */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Erzwingt einheitliche linke Ausrichtung */
+  width: 80%; /* Breite anpassen, damit die Listen überall gleich sind */
+  max-width: 400px; /* Einheitliche maximale Breite für Konsistenz */
+}
+
+/* Hauptkategorien fett, aber ohne Bullet-Point */
+.solutions > li {
+  font-weight: bold;
+  list-style-type: none;
+}
+
+/* Unterpunkte mit einheitlicher Einrückung */
+.solutions ul {
+  list-style-type: circle;
+  padding-left: 10px; /* Einheitliche Einrückung für alle Unterpunkte */
+  margin: 5px 0 0 0;
+  text-align: left;
+  width: 100%; /* Stellt sicher, dass alle Unterpunkte dieselbe Breite nutzen */
+}
+
+/* Normaler Stil für Unterpunkte */
+.solutions ul li {
+  font-weight: normal;
+  display: list-item;
+}
+
+.category {
+  margin-top: 20px; /* Erhöhe den Abstand nach oben */
+  font-weight: bold;
+  display: block; /* Stellt sicher, dass die Kategorie als eigener Block erscheint */
+}
+
+li {
+  font-size: 1.1rem;
+  color: #303030;
+}
+
+article {
+  margin-bottom: 3em;
+}
+
+section {
+  width: 100%;
+}
+
+/* Für Darstellung mit Zeilenumbruch - bei Referenzen verwende */
+section > :last-child,
+article > :last-child,
+section:last-child,
+article:last-child {
+  margin-bottom: 0;
+}
+
+/* Image */
+
+.image {
+  display: inline-block;
+  position: relative;
+  margin: 0 auto 0em auto;
+}
+
+.image img {
+  display: block;
+  width: 100%;
+}
+
+.image-linkedin {
+  width: 2.5em;
+  height: auto;
+}
+
+.big {
+  padding: 1em 1em;
+  /* width: 500em; */
+  height: 2em;
+}
+
+/* input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover,
+.button:hover {
+  background-color: #460000;
+  color: #ffffff;
+} */
+
+/* Box */
+
+.box {
+  padding: 2rem;
+  background: #ffffff;
+  box-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.15),
+    0px 2px 3px 0px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.box.services {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: space-between; */
+  box-sizing: border-box;
+  background-color: #ffffff;
+  height: 30rem;
+}
+
+.box.portal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: space-between; */
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.box.technologies {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: space-between; */
+  box-sizing: border-box;
+  background-color: #ffffff;
+  height: 27em;
+}
+
+.box.project-management {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: space-between; */
+  box-sizing: border-box;
+  background-color: #ffffff;
+  height: 35em;
+}
+
+.box.references {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Inhalt linksbündig ausrichten */
+  text-align: center;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  padding: 16px;
+}
+
+.box.references .image {
+  display: block;        /* nicht nur inline-block */
+  margin: 0 auto 0rem;   /* links/rechts auto = zentriert */
+  max-width: 18rem;      /* optional Begrenzung der Bildbreite */
+}
+
+.box.references img {
+  margin-bottom: 15px; /* Abstand nach unten */
+  margin-top: 20px; /* Optional: Abstand nach oben */
+  max-width: 100%; /* Verhindert, dass Bilder zu groß werden */
+  display: block; /* Entfernt ungewollte Abstände durch Inline-Elementverhalten */
+}
+
+.box.references ul {
+  padding-left: 30px; /* Abstand zwischen Box-Rand und Aufzählung */
+  list-style-position: outside; /* Bulletpoints bleiben außerhalb des Textblocks */
+}
+
+.box.partner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  height: 29rem;
+}
+
+.box.partner .image {        /* nicht nur inline-block */
+  display: block;        /* nicht nur inline-block */
+  margin: 0 auto 0rem;   /* links/rechts auto = zentriert */
+  max-width: 18rem;      /* optional Begrenzung der Bildbreite */
+}
+
+.box.partner .image img {
+  display: block;
+  width: 80%;
+  height: auto;
+  margin: 0 auto;
+}
+
+
+.box.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  height: 56rem;
+}
+
+.box.about .image {
+  display: block;        /* nicht nur inline-block */
+  margin: 0 auto 0rem;   /* links/rechts auto = zentriert */
+  max-width: 18rem;      /* optional Begrenzung der Bildbreite */
+}
+
+.box.about .image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.icon {
+  display: inline-block;
+  font-size: 1.25em;
+  text-decoration: none;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon:before {
+  content: none; /* Sicherstellen, dass keine doppelten Icons entstehen */
+}
+
+/* Featured Icons */
+.icon.featured {
+  color: #ea8a95;
+  font-size: 4rem;
+  display: inline-flex;
+  margin: 0;
+  cursor: default;
+}
+
+/* Featured Icons */
+.icon.featured-intro {
+  color: #b4201f;
+  font-size: 4rem;
+  display: inline-flex;
+  margin: 0;
+  cursor: default;
+}
+
+.contact-icon {
+  display: flex;
+  position: absolute;
+  right: 0rem;
+  top: 1.2rem;
+}
+
+.icon.contact {
+  font-size: 1.8rem;
+  position: absolute;
+  top: 0rem;
+  right: 1rem;
+  color: #ffffff;
+  /* cursor: default; */
+}
+
+/* Wrappers */
+
+.wrapper {
+  padding: 7em 0 7em 0; /*vergrössert wrapper*/
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.wrapper.first {
+  padding: 0em 0 7em 0; /*vergrössert wrapper*/
+  box-shadow: none;
+}
+
+.wrapper.style1 {
+  background-image: none;
+  background-color: #ffffff;
+  min-height: 900px;
+}
+
+.wrapper.style2 {
+  background-color: #f4f4f4;
+  min-height: 900px;
+}
+
+.wrapper.style3 {
+  background-color: #fafafa;
+  min-height: 900px;
+}
+
+.wrapper.style4 {
+  background-color: #303030;
+  min-height: 900px;
+}
+
+.home {
+  display: flex;
+  position: absolute;
+  left: 1em;
+  top: 1em;
+  top: 0.7em;
+}
+
+.home img {
+  height: 2.3em;
+  position: absolute;
+  left: 0.5em;
+}
+
+/* Hamburger-Button Menu für Mobile */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  width: 2.5em;
+  height: 1.8em;
+  justify-content: space-between;
+  position: absolute;
+  top: 0.7em;
+  right: 0.5em;
+}
+
+.hamburger span {
+  display: block;
+  height: 4px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+/*TOP*/
+#top {
+  text-align: center;
+}
+
+#top header {
+  text-align: center;
+  padding-top: 0rem;
+  padding-bottom: 2rem;
+}
+
+#top .container {
+  max-width: 90rem; /* oder was du brauchst */
+  margin: 0 auto; /* <-- das zentriert den Block */
+  text-align: center;
+}
+
+#top .wrapper {
+  display: block;
+}
+
+#top .image {
+  width: 30em;
+}
+
+#top h1 {
+  margin-top: 0.35em;
+}
+
+#top p {
+  line-height: 1.75em;
+}
+
+#intro .container {
+  max-width: 90rem; /* oder was du brauchst */
+  margin: 0 auto; /* <-- das zentriert den Block */
+  text-align: center;
+}
+
+#intro .wrapper {
+  display: block;
+}
+
+#intro .image {
+  width: 30em;
+}
+
+#intro h1 {
+  margin-top: 0.35em;
+}
+
+#intro p {
+  font-size: 1.5em;
+  line-height: 1.75em;
+}
+
+.intro-block {
+  background-color: #fdf3f4; /* dezentes  hellrot */
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 100rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* optionaler Schatten */
+  color: #303030;
+  /* font-size: 1rem; */
+  line-height: 2rem;
+  font-size: 1rem;
+}
+
+.intro-block-project {
+  background-color: #f4f4f4; /* dezentes Grau */
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 100rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* optionaler Schatten */
+  color: #303030;
+  /* font-size: 1rem; */
+  line-height: 2rem;
+  font-size: 1rem;
+}
+
+.intro-titel {
+  color: #8f3a35;
+  text-align: center;
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 10px; /* optional */
+}
+
+.titel-link {
+  color: #b4201f; /* Beispiel: dein Firmenrot */
+  text-decoration: none;
+}
+
+.titel-link:hover {
+  color: #8f3a35; /* dunklere Variante beim Hover */
+  text-decoration: underline;
+}
+
+.kontakt-hinweis {
+  text-align: center;
+  font-size: 1.8em;
+  margin-top: 30px;
+}
+
+.kontakt-hinweis .icon {
+  font-size: 1.2em;
+}
+
+#demo {
+  scroll-margin-top: 0; /* Passt den Scrollabstand an */
+}
+
+.map-marker {
+  color: #ea8a95;
+  cursor: pointer;
+}
+
+.map-marker:hover {
+  color: #b4201f;
+}
+
+.email-link a {
+  color: #ea8a95; /* Standardfarbe für alle E-Mail-Links */
+  text-decoration: none; /* Unterstreichung entfernen */
+  transition: color 0.3s ease-in-out; /* Weicher Hover-Effekt */
+}
+
+.email-link a:hover {
+  color: #b4201f; /* Dunkleres Rot beim Hover */
+  text-decoration: underline;
+}
+
+.phone-link a {
+  color: #ea8a95; /* Standardfarbe für alle E-Mail-Links */
+  text-decoration: none; /* Unterstreichung entfernen */
+  transition: color 0.3s ease-in-out; /* Weicher Hover-Effekt */
+}
+
+.phone-link a:hover {
+  color: #b4201f; /* Dunkleres Rot beim Hover */
+  text-decoration: underline;
+}
+
+.youtube-placeholder {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 16/9;
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+}
+
+.youtube-placeholder img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.youtube-thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.youtube-iframe {
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 16/10;
+  display: block;
+  border: none;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 28px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease-in-out;
+}
+
+.play-button:hover {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+.language-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* zentriert die Elemente */
+  gap: 1rem 1.5rem; /* Abstand zwischen Einträgen */
+  margin-top: 0.2rem; /* reduziert Abstand nach dem Text */
+  align-items: center;
+}
+
+.language-list .lang-badge {
+  display: inline-block;
+  background: #ea8a95;
+  color: #000;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  vertical-align: middle;
+  margin-right: 0rem;
+}
+
+#dynamic-footer {
+  transition: opacity 0.5s ease;
+  width: 100%;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}
+
+#footer-static {
+  padding: 8px 0;
+  background-color: #303030;
+  color: #ffffff;
+  text-align: center;
+  padding: 2px 10px;
+  font-size: 10px;
+  border-top: none;
+  pointer-events: auto;
+}
+
+#footer-static #footer-text {
+  color: #ffffff !important;
+}
+
+#footer-dynamic {
+  transition: opacity 0.5s ease;
+  background-color: #303030;
+  color: #ffffff;
+  text-align: center;
+  padding: 5px 10px;
+  font-size: 12px;
+  transition: opacity 0.3s;
+  pointer-events: auto;
+}
+/* Navigation im Footer */
+#footer-dynamic .footer-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  /* flex-wrap: wrap;*/
+  justify-content: center;
+  gap: 10px; /* Abstand zwischen Links */
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+#footer-dynamic .footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 10px;
+}
+
+/* Hover-Zustand */
+#footer-dynamic .footer-link:hover,
+#footer-dynamic .footer-link:focus {
+  text-decoration: underline;
+}
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 8px;             /* Breite des Streifens – anpassbar */
+    background-color: #303030; /* dein dunkles Grau */
+    z-index: 999;           /* vor allem Content, aber unter Menü/Footer wenn nötig */
+    pointer-events: none;   /* verhindert Klickprobleme */
+}
+
+body::before {
+    left: 0; /* linker Streifen */
+}
+
+body::after {
+    right: 0; /* rechter Streifen */
+}
+
+.dropdown-content {
+    /* Wichtig: Versteckt den Inhalt standardmäßig */
+    display: none;
+    background-color: #303030;
+
+    /* Der Rest des Stylings, wie Position, Hintergrund, etc. */
+    position: absolute;
+    /* ... andere Stile ... */
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+:root {
+  --itf-red: #b4201f;
+  --itf-red-dark: #460000;
+  --itf-grey: #303030;
+}
+
+/* Hero */
+.hero {
+    margin-top: 0;
+    padding-top: 0;
+    /* optional: Entfernt auch den unteren Abstand, falls vorhanden */
+    margin-bottom: 0;
+  text-align: left;
+}
+
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 1.8em;
+  color: #666;
+  margin: 0 0 1em;
+}
+
+.hero-title {
+  font-size: 2.6em;
+  margin: 0 0 0.4em;
+  color: var(--itf-grey);
+}
+
+.hero-text {
+  font-size: 1.8rem;
+  line-height: 2.3;
+  margin: 0 0 2.5em;
+  color: #444;
+}
+
+/* Buttons */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+    margin: 1rem auto 1rem;
+    max-width: 250rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.0rem 1.6rem;
+  border-radius: 999px;
+  font-size: 1.4em;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  background-color: var(--itf-red) !important;
+      color: #fff !important;
+      border-color: var(--itf-red) !important;
+}
+
+.btn-primary {
+  background-color: var(--itf-red);
+  color: #fff;
+  border-color: var(--itf-red);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+  background-color: #b4201f !important;
+      border-color: #8f3a35 !important;
+      color: #fff !important;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 16px rgba(180, 32, 31, 0.2);
+}
+
+.btn-secondary {
+  background: #fff;
+  color: var(--itf-grey);
+  border: 1px solid #ccc;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+  background-color: #b4201f !important;
+      border-color: #8f3a35 !important;
+      color: #fff !important;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 16px rgba(180, 32, 31, 0.2);
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  letter-spacing: 0.02em;
+  color: #444;
+  margin: 0 0 2.75rem;
+}
+
+/* Container für die zwei Leistungen */
+.hero-services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1rem auto 1rem;
+  max-width: 200rem;
+}
+
+/* Einzelne Karte */
+.hero-card {
+  flex: 1 1 250px;
+  max-width: 42rem;
+  background: #f4f4f4;
+  padding: 2rem 2.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.hero-card-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+  text-align: center;
+}
+
+.hero-card-text {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  margin: 0;
+  color: #666;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+.hero-card-text strong {
+    color: #b4201f;
+    font-size: 1.5rem;
+    font-weight: 630;
+      display: inline-block;
+  margin-bottom: 0.15rem;
+}
+
+.logo {
+  display: block;
+  /* Setzt eine vernünftige Maximalbreite für das Logo auf Desktop */
+  max-width: 600px;
+  height: auto;
+  /* Zentriert das Logo auf dem Desktop mit dem gewünschten linken Rand (z.B. 5rem) */
+  margin: 6em 0em 0em 5rem;
+}
+
+/* Versteckt den mobilen Text standardmässig */
+.logo-mobile-text {
+    display: none;
+}
+
+
+/* Zentriert die Call-to-Action Buttons unter den Hero-Karten */
+.hero-buttons-container { /* NEUE REGEL */
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 0rem;
+}
+
+
+/*24.11.2025*/
+.contact-popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.contact-popup {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 360px;
+    max-width: 90%;
+    position: relative;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    font-family: inherit;
+}
+
+.contact-popup h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #303030;
+    font-size: 1.4rem;
+}
+
+.contact-popup p {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #303030;
+    font-size: 0.95rem;
+}
+
+.close-btn {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #8f3a35;
+}
+
+.close-btn:hover {
+    color: #b4201f;
+}
+
+.contact-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-link {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    background: #f7f3f3;
+    color: #303030;
+    border: 1px solid #e0d6d6;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.contact-link:hover {
+    background: #b4201f;
+    border-color: #b4201f;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+#kufo label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: #303030;
+}
+
+#kufo textarea {
+    width: 100%;
+    height: 90px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+#kufo textarea:focus {
+    outline: none;
+    border-color: #b4201f;
+    box-shadow: 0 0 0 1px rgba(180, 32, 31, 0.2);
+}
+
+  #kufo,
+  #kufo #kufo-msg,
+  #kufo #kufo-email,
+  #kufo button.popup-btn-primary {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #kufo #kufo-msg {
+    display: block;
+    min-height: 160px;
+    resize: vertical;
+  }
+
+  #kufo-email {
+    height: 30px;          /* z.B. 44–56px je nach Geschmack */
+    padding: 10px 14px;
+    font-size: 1rem;       /* optional etwas grösser */
+    box-sizing: border-box;
+  }
+
+.popup-btn-primary {
+    margin-top: 8px;
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    background: #b4201f;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.popup-btn-primary:hover {
+    background: #8f3a35;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.kufo-status {
+    font-size: 0.9rem;
+    color: #303030;
+}
+
+/* NUR "Unverbindlich Anfragen" in Mobile rot machen */
+#btn-kontakt {
+    background-color: var(--itf-red) !important;
+    color: #fff !important;
+    border-color: var(--itf-red) !important;
+}
+
+/* Höhe & Breite angleichen wie btn-primary */
+#btn-kontakt {
+    width: auto;
+    padding: 0.7em 1.4em;
+    font-size: 1.4em;
+    letter-spacing: 0.03em;
+}
+
+#btn-kontakt:hover {
+    background-color: #8f3a35 !important;
+    border-color: #8f3a35 !important;
+    color: #fff !important;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 16px rgba(180, 32, 31, 0.2);
+}
+
+/* Grunddesign der Nav: Flexbox */
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;        /* Erlaubt Umbruch, falls nötig */
+    flex-direction: column; /* Mobile: Untereinander */
+    align-items: center;
+    gap: 8px;               /* Abstand zwischen den Elementen */
+    padding: 10px;
+}
+
+/* Desktop-Ansicht (ab Tablet-Breite) */
+@media screen and (min-width: 736px) {
+    .footer-nav {
+        flex-direction: row; /* Nebeneinander */
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Optionale Trennstriche zwischen den Links auf Desktop */
+    .footer-link:not(:last-child):after {
+        content: "|";
+        margin-left: 15px;
+        color: rgba(255, 255, 255, 0.3);
+    }
+}
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+/* 1. Überall den Flieger erzwingen (auch auf Icons) */
+html, body, body *, 
+i, span, svg, 
+.icon, .featured, .fa-solid {
+  cursor: url('../../itf_cursor.png') 0 0, auto !important;
+}
+
+/* 2. Hover-Effekt: Wenn man über klickbare Dinge fährt */
+/* Das gilt für Links, Buttons und alles DARIN (wie die Icons in den Buttons) */
+a:hover, 
+button:hover, 
+a:hover *, 
+button:hover *,
+.dropdown:hover > a,
+#hamburger:hover,
+#hamburger:hover span {
+  cursor: url('../../itf_cursor_hover.png') 0 0, pointer !important;
+}
+
+.map-container {
+	display: inline-block;
+	border-radius: 16px;
+	overflow: hidden;
+	background: #ffffff;
+}
+
+.map-link {
+	position: relative;
+	display: inline-block;
+	text-decoration: none;
+}
+
+.map-image {
+	display: block;
+	width: 640px; /* kleiner */
+	max-width: 100%;
+	height: auto;
+	border-radius: 16px;
+}
+
+.map-overlay {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	padding: 12px 16px;
+	background: rgba(48, 48, 48, 0.82);
+	color: #ffffff;
+	font-size: 0.95rem;
+	text-align: center;
+	opacity: 0;
+	transition: opacity 0.2s ease-in-out;
+}
+
+.map-link:hover .map-overlay {
+	opacity: 1;
+}
+
+.map-container {
+	display: inline-block;
+	border-radius: 16px;
+	overflow: hidden;
+	background: #ffffff;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+#yt-placeholder {
+    margin-left: auto;
+    margin-right: auto;
+}
